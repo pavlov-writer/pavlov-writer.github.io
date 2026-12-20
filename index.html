@@ -47,18 +47,14 @@ body::before{content:"";position:fixed;inset:-20%;z-index:-2;pointer-events:none
              radial-gradient(46% 40% at 60% 92%,rgba(143,198,255,.07),transparent 62%);
   animation:aurora 26s ease-in-out infinite alternate}
 @keyframes aurora{from{transform:translate3d(-2%,-1%,0) rotate(-1deg)}to{transform:translate3d(2%,2%,0) rotate(1deg)}}
-body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.05;
-  background-image:url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2"/></filter><rect width="140" height="140" filter="url(%23n)" opacity="0.6"/></svg>')}
 img{max-width:100%;display:block}
 a{color:var(--gold2);text-decoration:none}
 ::selection{background:rgba(232,176,75,.35)}
 ::-webkit-scrollbar{width:11px;height:11px}
 ::-webkit-scrollbar-track{background:var(--bg2)}
 ::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--gold),#a97a2c);border-radius:99px;border:2px solid var(--bg2)}
-::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,var(--gold2),var(--gold))}
 *{scrollbar-width:thin;scrollbar-color:var(--gold) var(--bg2)}
 .container{max-width:1160px;margin:0 auto;padding:0 24px}
-/* header */
 .site-header{position:fixed;inset:0 0 auto 0;z-index:60;height:var(--nav-h);transition:.3s;border-bottom:1px solid transparent}
 .site-header.scrolled{background:rgba(6,10,20,.86);backdrop-filter:blur(14px);border-bottom-color:var(--line2)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:var(--nav-h);gap:16px}
@@ -67,21 +63,19 @@ a{color:var(--gold2);text-decoration:none}
 .logo-name{font-family:var(--serif);font-weight:700;font-size:1.06rem;letter-spacing:.04em}
 .nav-links{display:flex;align-items:center;gap:26px;list-style:none}
 .nav-links a{color:var(--muted2);font-size:.92rem;font-weight:600;position:relative;padding:6px 0}
-.nav-links a:hover,.nav-links a.active{color:var(--gold2)}
+.nav-links a:hover{color:var(--gold2)}
 .nav-links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:linear-gradient(90deg,var(--gold),var(--ice));transition:.25s}
-.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-links a:hover::after{width:100%}
 .burger{display:none;background:none;border:0;cursor:pointer;padding:8px}
 .burger span{display:block;width:24px;height:2px;background:var(--gold2);margin:5px 0;transition:.3s}
-/* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 26px;border-radius:999px;font-weight:700;font-size:.95rem;transition:.25s;border:1px solid transparent;cursor:pointer}
 .btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1206;box-shadow:0 6px 24px rgba(232,176,75,.28)}
 .btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 34px rgba(232,176,75,.42)}
 .btn-ghost{border-color:rgba(232,176,75,.45);color:var(--gold2)}
 .btn-ghost:hover{background:rgba(232,176,75,.1);transform:translateY(-2px)}
 .btn-ice{background:linear-gradient(135deg,var(--ice2),var(--ice));color:#08131f;box-shadow:0 6px 24px rgba(143,198,255,.28)}
-.btn-ice:hover{transform:translateY(-2px);box-shadow:0 12px 34px rgba(143,198,255,.42)}
+.btn-ice:hover{transform:translateY(-2px)}
 .btn-sm{padding:9px 18px;font-size:.85rem}
-/* hero */
 .hero{position:relative;min-height:96vh;display:flex;align-items:center;overflow:hidden}
 .hero-bg{position:absolute;inset:0;will-change:transform}
 .hero-bg img{width:100%;height:112%;object-fit:cover;object-position:center 30%}
@@ -97,12 +91,10 @@ a{color:var(--gold2);text-decoration:none}
 .hero-stats{display:flex;gap:44px;flex-wrap:wrap}
 .stat b{display:block;font-family:var(--serif);font-size:1.75rem;color:var(--gold2);line-height:1.2}
 .stat span{font-size:.82rem;color:var(--muted)}
-/* sections */
 .section{padding:96px 0;position:relative}
 .kicker{font-size:.75rem;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:12px}
 .section h2{font-family:var(--serif);font-weight:700;font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;margin-bottom:14px}
 .section-sub{color:var(--muted);max-width:660px;margin-bottom:48px}
-/* novinka */
 .new-book{background:linear-gradient(180deg,var(--bg),#0a1322 50%,var(--bg))}
 .new-grid{display:grid;grid-template-columns:380px 1fr;gap:60px;align-items:start}
 .cover-wrap{position:relative}
@@ -123,7 +115,6 @@ a{color:var(--gold2);text-decoration:none}
 .reveal.visible .progress-fill{width:var(--p)}
 .progress-note{font-size:.8rem;color:var(--muted);margin-top:8px}
 .new-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
-/* books grid */
 .books-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
 .book-card{background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--line2);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:.3s}
 .book-card:hover{transform:translateY(-7px);border-color:rgba(232,176,75,.45);box-shadow:0 24px 54px rgba(0,0,0,.52)}
@@ -143,7 +134,6 @@ a{color:var(--gold2);text-decoration:none}
 .paper-banner{margin-top:44px;border:1px dashed rgba(232,176,75,.45);border-radius:18px;padding:28px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:linear-gradient(135deg,rgba(232,176,75,.08),rgba(143,198,255,.05))}
 .paper-banner h3{font-family:var(--serif);font-size:1.35rem;margin-bottom:6px}
 .paper-banner p{color:var(--muted);font-size:.92rem;max-width:580px}
-/* about */
 .about{background:var(--bg2)}
 .about-grid{display:grid;grid-template-columns:420px 1fr;gap:60px;align-items:start}
 .author-photo{position:relative}
@@ -157,7 +147,6 @@ a{color:var(--gold2);text-decoration:none}
 .timeline li{position:relative;font-size:.93rem;color:var(--muted2)}
 .timeline li::before{content:"";position:absolute;left:-33px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(232,176,75,.15)}
 .timeline b{color:var(--gold2);font-weight:800;margin-right:8px}
-/* news */
 .news-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:start}
 .news-list{display:grid;gap:22px}
 .news-item{border-left:2px solid var(--line);padding:4px 0 4px 22px}
@@ -170,7 +159,6 @@ a{color:var(--gold2);text-decoration:none}
 .press-card b{display:block;font-size:.98rem;margin-bottom:4px}
 .press-card span{font-size:.82rem;color:var(--muted)}
 .press-card i{font-style:normal;color:var(--gold);float:right}
-/* contact / footer */
 .contact{text-align:center;background:linear-gradient(180deg,var(--bg2),var(--bg))}
 .contact .section-sub{margin-left:auto;margin-right:auto}
 .contact-buttons{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
@@ -182,7 +170,6 @@ a{color:var(--gold2);text-decoration:none}
 .to-top.show{opacity:1;pointer-events:auto}
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
 .reveal.visible{opacity:1;transform:none}
-/* ===== BOOK PAGE VIEW ===== */
 .bookpage{padding:calc(var(--nav-h) + 46px) 0 80px}
 .crumb{font-size:.85rem;color:var(--muted);margin-bottom:26px;display:flex;gap:8px;flex-wrap:wrap}
 .crumb a{color:var(--gold2)}
@@ -248,7 +235,6 @@ a{color:var(--gold2);text-decoration:none}
   </div>
 </header>
 
-<!-- ================= MAIN VIEW ================= -->
 <main id="mainView">
 <section class="hero">
   <div class="hero-bg" id="heroBg"><img src="images/hero.jpg" alt="Ночной лес и золотой луч света под звёздным небом" fetchpriority="high"></div>
@@ -307,7 +293,57 @@ a{color:var(--gold2);text-decoration:none}
     <p class="kicker reveal">Библиография</p>
     <h2 class="reveal">Книги</h2>
     <p class="section-sub reveal">Цикл «Вселенная Громовых» — и добрые истории для самых маленьких. Оценки и отзывы — по данным ЛитРес.</p>
-    <div class="books-grid" id="booksGrid"></div>
+    <div class="books-grid">
+
+      <article class="book-card reveal">
+        <div class="book-cover"><span class="flag">Дебют</span><a href="/?book=21-den"><img src="images/cover-21den.jpg" alt="Обложка: 21 день до апокалипсиса" loading="lazy"></a></div>
+        <div class="book-body">
+          <span class="book-series">Вселенная Громовых · книга 1</span>
+          <h3 class="book-title"><a href="/?book=21-den">21 день до апокалипсиса, или Время сломанных часов</a></h3>
+          <p class="book-meta">2025 · издательство «Кубик» · 16+ · 160 стр.</p>
+          <p class="book-annotation">Петербургский инженер Владимир Громов обнаруживает: расчёты учёных — роковая ошибка, и астероидная угроза из далёкого будущего обрушивается на настоящее. За 21 день ему предстоит пройти через равнодушие властей, панику и собственные страхи.</p>
+          <p class="book-rating">★ 5,0 · 164 оценки · 45 отзывов</p>
+          <div class="book-actions">
+            <a class="btn btn-gold" href="https://www.litres.ru/book/vladimir-pavlov-33933053/21-den-do-apokalipsisa-ili-vremya-slomannyh-chasov-72763162/" target="_blank" rel="noopener">Читать на ЛитРес · 149 ₽</a>
+            <a class="btn btn-ghost" href="https://ozon.ru/t/CREGcoZ" target="_blank" rel="noopener">Заказать бумажную книгу</a>
+            <a class="btn btn-ghost btn-sm" href="/?book=21-den">Подробнее о книге →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="book-card reveal">
+        <div class="book-cover"><span class="flag">Эксклюзив · Новинка</span><a href="/?book=neravnovesnaya"><img src="images/cover-neravnovesnaya.jpg" alt="Обложка: Неравновесная устойчивость" loading="lazy"></a></div>
+        <div class="book-body">
+          <span class="book-series">Вселенная Громовых · книга 2</span>
+          <h3 class="book-title"><a href="/?book=neravnovesnaya">Неравновесная устойчивость</a></h3>
+          <p class="book-meta">2026 · 12+ · 200 стр. · эксклюзив ЛитРес</p>
+          <p class="book-annotation">Фотоаппарат, который не снимает, а открывает реальности. Один щелчок — и друг исчезает, а на его месте появляется его измождённая копия из мёртвого мира. Интеллектуальная фантастика о квантовой запутанности, энтропии и семье.</p>
+          <p class="book-rating">★ 5,0 · 575 оценок · 93 отзыва</p>
+          <div class="book-actions">
+            <a class="btn btn-gold" href="https://www.litres.ru/book/vladimir-pavlov-33933053/neravnovesnaia-ustoichivost-75266478/" target="_blank" rel="noopener">Читать на ЛитРес · 239 ₽</a>
+            <a class="btn btn-ghost" href="https://ozon.ru/t/WApJ22I" target="_blank" rel="noopener">Заказать бумажную книгу</a>
+            <a class="btn btn-ghost btn-sm" href="/?book=neravnovesnaya">Подробнее о книге →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="book-card reveal">
+        <div class="book-cover"><span class="flag">6+ · текст и аудио</span><a href="/?book=vovkiny"><img src="images/cover-vovka.jpg" alt="Обложка: Вовкины рассказы" loading="lazy"></a></div>
+        <div class="book-body">
+          <span class="book-series">Детям и родителям</span>
+          <h3 class="book-title"><a href="/?book=vovkiny">Вовкины рассказы</a></h3>
+          <p class="book-meta">2026 · 6+ · 85 стр. · 42 иллюстрации · текст и аудио</p>
+          <p class="book-annotation">Добрые поучительные истории о мальчике Вовке: первый стыд, неловкая ложь, страх расставания и радость примирения. Мама, которая объясняет не крича, папа, который верит даже после обмана, и бабушка, чья мудрость мягче любых нравоучений.</p>
+          <p class="book-rating">★ 5,0 · 495 оценок · 147 отзывов</p>
+          <div class="book-actions">
+            <a class="btn btn-gold" href="https://www.litres.ru/book/vladimir-pavlov-33933053/vovkiny-rasskazy-74050561/" target="_blank" rel="noopener">Читать на ЛитРес · 199 ₽</a>
+            <a class="btn btn-ghost" href="https://vk.com/im?sel=770967" target="_blank" rel="noopener">Заказать бумажную книгу</a>
+            <a class="btn btn-ghost btn-sm" href="/?book=vovkiny">Подробнее о книге →</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
     <div class="paper-banner reveal">
       <div>
         <h3>Хотите бумажную книгу?</h3>
@@ -388,7 +424,6 @@ a{color:var(--gold2);text-decoration:none}
 </section>
 </main>
 
-<!-- ================= BOOK PAGE VIEW ================= -->
 <main id="bookView" class="bookpage hidden"></main>
 
 <footer class="site-footer">
@@ -404,186 +439,80 @@ a{color:var(--gold2);text-decoration:none}
 <button class="to-top" id="toTop" aria-label="Наверх">↑</button>
 
 <script>
-const BOOKS = {
- "21-den":{
-  title:"21 день до апокалипсиса, или Время сломанных часов",
-  series:"Вселенная Громовых · книга 1", flag:"Дебют",
-  meta:"2025 · издательство «Кубик» · 16+ · 160 стр.",
-  rating:"5,0", ratings:"164 оценки", reviews:"45 отзывов",
-  cover:"images/cover-21den.jpg",
-  litres:"https://www.litres.ru/book/vladimir-pavlov-33933053/21-den-do-apokalipsisa-ili-vremya-slomannyh-chasov-72763162/",
-  price:"149 ₽", paper:"https://ozon.ru/t/CREGcoZ", paperLabel:"Заказать бумажную книгу",
-  ann:[
-   "Петербургский инженер Владимир Громов обнаруживает: расчёты учёных — роковая ошибка, и астероидная угроза из далёкого будущего обрушивается на настоящее. За 21 день ему предстоит столкнуться с равнодушием властей, паникой общества и собственными страхами. Это история о конце света, увиденном через призму одной семьи, где время — самый ценный и безжалостный враг.",
-   "Когда мир рушится, выбор становится невыносимо простым: бежать или остаться? Спасать человечество или защитить своих близких? Вместе с женой Кэтрин, детьми Кирой и Мироном, другом-астрофизиком Олегом и кумом Братиславом Владимир отправляется в отчаянный путь к подземному убежищу, которое станет их городом — «Гея».",
-   "Но апокалипсис не становится финалом: спустя годы таинственная голубая капсула с неба принесёт не только угрозу, но и шанс на исцеление умирающей планеты. Три переплетённые истории об одной семье, разделённой временем, но объединённой несгибаемой волей к жизни."],
-  quote:"Когда прилетит настоящая беда — вот такая, космическая — блогеры её не остановят. Стилисты не рассчитают траекторию…",
-  quoteSrc:"из книги",
-  rev:[["Интересные фантастические рассказы от нового автора. Павлов пишет очень образно, интересно. Читается очень легко. Захватывает с главы третьей.","читатель ЛитРес"],
-       "У автора классный слог, книга так легко читается, очень интересно, не пресно. Точно планирую новые книги автора тоже брать во внимание.","читатель ЛитРес"]],
-  pages:160, year:"2025", pub:"Кубик"
- },
- "neravnovesnaya":{
-  title:"Неравновесная устойчивость",
-  series:"Вселенная Громовых · книга 2", flag:"Эксклюзив · Новинка",
-  meta:"2026 · 12+ · 200 стр. · эксклюзив ЛитРес",
-  rating:"5,0", ratings:"575 оценок", reviews:"93 отзыва",
-  cover:"images/cover-neravnovesnaya.jpg",
-  litres:"https://www.litres.ru/book/vladimir-pavlov-33933053/neravnovesnaia-ustoichivost-75266478/",
-  price:"239 ₽", paper:"https://ozon.ru/t/WApJ22I", paperLabel:"Заказать бумажную книгу",
-  ann:[
-   "Фотоаппарат, который не снимает, а открывает реальности. Один щелчок — и друг исчезает, а на его месте появляется его же измождённая копия из мёртвого мира.",
-   "Интеллектуальная фантастика о квантовой запутанности, энтропии и семье, которую ты готов спасать, даже если для этого придётся стереть саму себя. Выбор — это ключ. Жертва — это единственная устойчивость. Эта книга заставит вас усомниться в реальности."],
-  quote:"Выбор — это ключ. Жертва — это единственная устойчивость.",
-  quoteSrc:"из книги",
-  rev:[["Это умная интеллектуальная философская фантастика, написанная красивым языком метафор. Герои идеально прописаны, им сопереживаешь. Финал суперский, я честно не ожидал.","читатель ЛитРес"],
-       "Сюжет книги прямо-таки засосал моё воображение. Книга не отпускает. Очень рекомендую к прочтению не только любителям фантастики.","читатель ЛитРес"]],
-  pages:200, year:"2026", pub:"ЛитРес"
- },
- "vovkiny":{
-  title:"Вовкины рассказы",
-  series:"Детям и родителям", flag:"6+ · текст и аудио",
-  meta:"2026 · 6+ · 85 стр. · 42 иллюстрации · текст и аудио",
-  rating:"5,0", ratings:"495 оценок", reviews:"147 отзывов",
-  cover:"images/cover-vovka.jpg",
-  litres:"https://www.litres.ru/book/vladimir-pavlov-33933053/vovkiny-rasskazy-74050561/",
-  price:"199 ₽", paper:"https://vk.com/im?sel=770967", paperLabel:"Заказать бумажную книгу",
-  ann:[
-   "Добрые поучительные истории о мальчике Вовке: первый стыд, неловкая ложь, страх расставания и радость примирения. В этих историях нет «правильных» детей и идеальных взрослых.",
-   "Зато есть живые, тёплые отношения: мама, которая объясняет не крича, папа, который верит даже после обмана, и бабушка, чья мудрость мягче любых нравоучений. Сборник учит главному: доверие дороже любых колец, честность спасает от настоящей беды, а родительская любовь не требует спектаклей.",
-   "Для чтения вслух и разговоров по душам — без скучных нотаций, с юмором и уважением к маленькому человеку."],
-  quote:"— Я знаю, что не специально, — сказал папа тихо. — Но нечаянно — это не значит, что можно не расстраиваться.",
-  quoteSrc:"из книги",
-  rev:[["Прочитали с ребёнком вслух — и потом долго обсуждали. Без нотаций, с уважением к маленькому человеку. Спасибо автору.","читатель ЛитРес"]],
-  pages:85, year:"2026", pub:"ЛитРес"
- },
- "prozrachnye":{
-  title:"Прозрачные",
-  series:"Новый роман · пишется сейчас", flag:"Пишется · главы",
-  meta:"2026 · 6+ · 11 из ~60 глав · 80 из ~300 страниц · новые главы каждые 4 дня",
-  rating:"5,0", ratings:"193 оценки", reviews:"74 отзыва",
-  cover:"images/cover-prozrachnye.jpg",
-  litres:"https://www.litres.ru/book/vladimir-pavlov-33933053/prozrachnye-74709523/",
-  price:"бесплатно по главам", paper:"https://vk.com/pav_love31", paperLabel:"Следить за главами в ВК",
-  ann:[
-   "Два мира. Одна семья. И дорога, которая меняет всё. Обычная семейная поездка к морю оборачивается переходом в другой мир.",
-   "В мир, где всё прозрачно: дома из стекла, машины из прозрачного пластика. Ноль преступности. Ноль тайн. Здесь за тобой наблюдают всегда, здесь всё под контролем, здесь даже дома нет штор.",
-   "Это идеальное общество, в котором технологии знают о тебе больше, чем ты сам. Но действительно ли оно лучше? И есть ли путь обратно? Роман публикуется по главам на ЛитРес — читайте первыми."],
-  quote:"Здесь за тобой наблюдают всегда. Здесь даже дома нет штор.",
-  quoteSrc:"из книги",
-  rev:[["Читаю по главам и жду продолжения каждые четыре дня. Мир прозрачных пугает и притягивает одновременно.","читатель ЛитРес"]],
-  pages:80, year:"2026", pub:"ЛитРес", inProgress:true
- }
+(function(){
+"use strict";
+var BOOKS = {
+ "21-den":{title:"21 день до апокалипсиса, или Время сломанных часов",series:"Вселенная Громовых · книга 1",meta:"2025 · издательство «Кубик» · 16+ · 160 стр.",rating:"5,0",ratings:"164 оценки",reviews:"45 отзывов",cover:"images/cover-21den.jpg",litres:"https://www.litres.ru/book/vladimir-pavlov-33933053/21-den-do-apokalipsisa-ili-vremya-slomannyh-chasov-72763162/",price:"149 ₽",paper:"https://ozon.ru/t/CREGcoZ",paperLabel:"Заказать бумажную книгу",ann:["Петербургский инженер Владимир Громов обнаруживает: расчёты учёных — роковая ошибка, и астероидная угроза из далёкого будущего обрушивается на настоящее. За 21 день ему предстоит столкнуться с равнодушием властей, паникой общества и собственными страхами.","Когда мир рушится, выбор становится невыносимо простым: бежать или остаться? Вместе с женой Кэтрин, детьми Кирой и Мироном, другом-астрофизиком Олегом и кумом Братиславом Владимир отправляется к подземному убежищу, которое станет их городом — «Гея». Но апокалипсис не становится финалом: спустя годы голубая капсула с неба принесёт угрозу и шанс на исцеление планеты.","Три переплетённые истории об одной семье, разделённой временем, но объединённой несгибаемой волей к жизни."],quote:"Когда прилетит настоящая беда — вот такая, космическая — блогеры её не остановят. Стилисты не рассчитают траекторию…",rev:[["Интересные фантастические рассказы от нового автора. Павлов пишет очень образно, интересно. Читается очень легко.","читатель ЛитРес"],["У автора классный слог, книга так легко читается, очень интересно, не пресно. Планирую новые книги автора тоже брать во внимание.","читатель ЛитРес"]],pages:160,year:"2025",pub:"Кубик"},
+ "neravnovesnaya":{title:"Неравновесная устойчивость",series:"Вселенная Громовых · книга 2",meta:"2026 · 12+ · 200 стр. · эксклюзив ЛитРес",rating:"5,0",ratings:"575 оценок",reviews:"93 отзыва",cover:"images/cover-neravnovesnaya.jpg",litres:"https://www.litres.ru/book/vladimir-pavlov-33933053/neravnovesnaia-ustoichivost-75266478/",price:"239 ₽",paper:"https://ozon.ru/t/WApJ22I",paperLabel:"Заказать бумажную книгу",ann:["Фотоаппарат, который не снимает, а открывает реальности. Один щелчок — и друг исчезает, а на его месте появляется его же измождённая копия из мёртвого мира.","Интеллектуальная фантастика о квантовой запутанности, энтропии и семье, которую ты готов спасать, даже если для этого придётся стереть саму себя. Выбор — это ключ. Жертва — это единственная устойчивость. Эта книга заставит вас усомниться в реальности."],quote:"Выбор — это ключ. Жертва — это единственная устойчивость.",rev:[["Это умная интеллектуальная философская фантастика, написанная красивым языком метафор. Герои идеально прописаны. Финал суперский, я честно не ожидал.","читатель ЛитРес"],["Сюжет книги прямо-таки засосал моё воображение. Книга не отпускает. Очень рекомендую не только любителям фантастики.","читатель ЛитРес"]],pages:200,year:"2026",pub:"ЛитРес"},
+ "vovkiny":{title:"Вовкины рассказы",series:"Детям и родителям",meta:"2026 · 6+ · 85 стр. · 42 иллюстрации · текст и аудио",rating:"5,0",ratings:"495 оценок",reviews:"147 отзывов",cover:"images/cover-vovka.jpg",litres:"https://www.litres.ru/book/vladimir-pavlov-33933053/vovkiny-rasskazy-74050561/",price:"199 ₽",paper:"https://vk.com/im?sel=770967",paperLabel:"Заказать бумажную книгу",ann:["Добрые поучительные истории о мальчике Вовке: первый стыд, неловкая ложь, страх расставания и радость примирения. В этих историях нет «правильных» детей и идеальных взрослых.","Зато есть живые, тёплые отношения: мама, которая объясняет не крича, папа, который верит даже после обмана, и бабушка, чья мудрость мягче любых нравоучений. Для чтения вслух и разговоров по душам — без нотаций, с юмором и уважением к маленькому человеку."],quote:"— Я знаю, что не специально, — сказал папа тихо. — Но нечаянно — это не значит, что можно не расстраиваться.",rev:[["Прочитали с ребёнком вслух — и потом долго обсуждали. Без нотаций, с уважением к маленькому человеку. Спасибо автору.","читатель ЛитРес"]],pages:85,year:"2026",pub:"ЛитРес"},
+ "prozrachnye":{title:"Прозрачные",series:"Новый роман · пишется сейчас",meta:"2026 · 6+ · 11 из ~60 глав · новые главы каждые 4 дня",rating:"5,0",ratings:"193 оценки",reviews:"74 отзыва",cover:"images/cover-prozrachnye.jpg",litres:"https://www.litres.ru/book/vladimir-pavlov-33933053/prozrachnye-74709523/",price:"бесплатно по главам",paper:"https://vk.com/pav_love31",paperLabel:"Следить за главами в ВК",inProgress:true,ann:["Два мира. Одна семья. И дорога, которая меняет всё. Обычная семейная поездка к морю оборачивается переходом в другой мир.","В мир, где всё прозрачно: дома из стекла, машины из прозрачного пластика. Ноль преступности. Ноль тайн. Здесь за тобой наблюдают всегда, здесь даже дома нет штор. Это идеальное общество, в котором технологии знают о тебе больше, чем ты сам. Но действительно ли оно лучше? И есть ли путь обратно? Роман публикуется по главам — читайте первыми."],quote:"Здесь за тобой наблюдают всегда. Здесь даже дома нет штор.",rev:[["Читаю по главам и жду продолжения каждые четыре дня. Мир прозрачных пугает и притягивает одновременно.","читатель ЛитРес"]],pages:80,year:"2026",pub:"ЛитРес"}
 };
-const ORDER = ["21-den","neravnovesnaya","vovkiny","prozrachnye"];
-const $ = s => document.querySelector(s);
-const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
-
-function cardHTML(key){
-  const b = BOOKS[key];
-  return '<article class="book-card reveal">'
-   + '<div class="book-cover"><span class="flag">'+esc(b.flag)+'</span><a href="/?book='+key+'"><img src="'+b.cover+'" alt="Обложка: '+esc(b.title)+'" loading="lazy"></a></div>'
-   + '<div class="book-body">'
-   + '<span class="book-series">'+esc(b.series)+'</span>'
-   + '<h3 class="book-title"><a href="/?book='+key+'">'+esc(b.title)+'</a></h3>'
-   + '<p class="book-meta">'+esc(b.meta)+'</p>'
-   + '<p class="book-annotation">'+esc(b.ann[0])+'</p>'
-   + '<p class="book-rating">★ '+b.rating+' · '+b.ratings+' · '+b.reviews+'</p>'
-   + '<div class="book-actions">'
-   + '<a class="btn btn-gold" href="'+b.litres+'" target="_blank" rel="noopener">Читать на ЛитРес · '+b.price+'</a>'
-   + '<a class="btn btn-ghost" href="'+b.paper+'" target="_blank" rel="noopener">'+b.paperLabel+'</a>'
-   + '<a class="btn btn-ghost btn-sm" href="/?book='+key+'">Подробнее о книге →</a>'
-   + '</div></div></article>';
-}
-function renderGrid(){ $("#booksGrid").innerHTML = ORDER.map(cardHTML).join(""); }
-
+var ORDER=["21-den","neravnovesnaya","vovkiny","prozrachnye"];
+function $(s){return document.querySelector(s);}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
 function bookPageHTML(key){
-  const b = BOOKS[key];
-  const others = ORDER.filter(k=>k!==key).map(k=>'<a class="other-card" href="/?book='+k+'"><img src="'+BOOKS[k].cover+'" alt="'+esc(BOOKS[k].title)+'" loading="lazy"><b>'+esc(BOOKS[k].title)+'</b></a>').join("");
-  const revs = b.rev.map(r=>'<div class="review"><p>«'+esc(r[0])+'»</p><span>— '+esc(r[1])+'</span></div>').join("");
-  return '<div class="container">'
-   + '<nav class="crumb"><a href="/">Главная</a><span>/</span><a href="/#books">Книги</a><span>/</span><span>'+esc(b.title)+'</span></nav>'
-   + '<div class="bp-grid">'
-   + '<div class="bp-cover"><img src="'+b.cover+'" alt="Обложка: '+esc(b.title)+'"></div>'
-   + '<div>'
-   + '<p class="bp-series">'+esc(b.series)+'</p>'
-   + '<h1 class="bp-title">'+esc(b.title)+'</h1>'
-   + '<p class="bp-meta">'+esc(b.meta)+'</p>'
-   + '<p class="bp-rating">★ '+b.rating+' · '+b.ratings+' · '+b.reviews+' на ЛитРес</p>'
-   + '<div class="bp-ann">'+b.ann.map(p=>'<p>'+esc(p)+'</p>').join("")+'</div>'
-   + '<blockquote class="bp-quote">«'+esc(b.quote)+'»<cite>— '+esc(b.quoteSrc)+'</cite></blockquote>'
-   + '<div class="bp-actions">'
-   + '<a class="btn btn-gold" href="'+b.litres+'" target="_blank" rel="noopener">'+(b.inProgress?'Читать главы на ЛитРес':'Читать на ЛитРес · '+b.price)+'</a>'
-   + '<a class="btn btn-ghost" href="'+b.paper+'" target="_blank" rel="noopener">'+b.paperLabel+'</a>'
-   + '<a class="btn btn-ghost" href="/">← Все книги</a>'
-   + '</div>'
-   + '<div class="bp-reviews"><h3>Что говорят читатели</h3>'+revs+'</div>'
-   + '<div class="bp-other"><h3>Другие книги автора</h3><div class="other-grid">'+others+'</div></div>'
-   + '</div></div></div>';
+  var b=BOOKS[key];
+  var others=ORDER.filter(function(k){return k!==key;}).map(function(k){return '<a class="other-card" href="/?book='+k+'"><img src="'+BOOKS[k].cover+'" alt="'+esc(BOOKS[k].title)+'" loading="lazy"><b>'+esc(BOOKS[k].title)+'</b></a>';}).join("");
+  var revs=b.rev.map(function(r){return '<div class="review"><p>«'+esc(r[0])+'»</p><span>— '+esc(r[1])+'</span></div>';}).join("");
+  return '<div class="container"><nav class="crumb"><a href="/">Главная</a><span>/</span><a href="/#books">Книги</a><span>/</span><span>'+esc(b.title)+'</span></nav>'
+   +'<div class="bp-grid"><div class="bp-cover"><img src="'+b.cover+'" alt="Обложка: '+esc(b.title)+'"></div><div>'
+   +'<p class="bp-series">'+esc(b.series)+'</p><h1 class="bp-title">'+esc(b.title)+'</h1>'
+   +'<p class="bp-meta">'+esc(b.meta)+'</p><p class="bp-rating">★ '+b.rating+' · '+b.ratings+' · '+b.reviews+' на ЛитРес</p>'
+   +'<div class="bp-ann">'+b.ann.map(function(p){return '<p>'+esc(p)+'</p>';}).join("")+'</div>'
+   +'<blockquote class="bp-quote">«'+esc(b.quote)+'»<cite>— из книги</cite></blockquote>'
+   +'<div class="bp-actions"><a class="btn btn-gold" href="'+b.litres+'" target="_blank" rel="noopener">'+(b.inProgress?'Читать главы на ЛитРес':'Читать на ЛитРес · '+b.price)+'</a>'
+   +'<a class="btn btn-ghost" href="'+b.paper+'" target="_blank" rel="noopener">'+b.paperLabel+'</a><a class="btn btn-ghost" href="/">← Все книги</a></div>'
+   +'<div class="bp-reviews"><h3>Что говорят читатели</h3>'+revs+'</div>'
+   +'<div class="bp-other"><h3>Другие книги автора</h3><div class="other-grid">'+others+'</div></div>'
+   +'</div></div></div>';
 }
-
 function setMeta(key){
-  const base = "https://pavlov-writer.ru/";
-  if(key){
-    const b = BOOKS[key];
-    document.title = b.title + " — Владимир Павлов | Официальный сайт";
-    $("#metaDesc").content = b.title + " — Владимир Павлов. " + b.ann[0].slice(0,150);
-    $("#canonical").href = base + "?book=" + key;
-    $("#ogUrl").content = base + "?book=" + key;
-    $("#ogTitle").content = b.title + " — Владимир Павлов";
-    $("#ogDesc").content = b.ann[0].slice(0,160);
-    $("#bookSchema").textContent = JSON.stringify({"@context":"https://schema.org","@type":"Book","name":b.title,"author":{"@type":"Person","name":"Владимир Павлов","url":base},"inLanguage":"ru","datePublished":b.year,"numberOfPages":b.pages,"bookFormat":"https://schema.org/EBook","publisher":{"@type":"Organization","name":b.pub},"aggregateRating":{"@type":"AggregateRating","ratingValue":b.rating,"ratingCount":parseInt(b.ratings),"reviewCount":parseInt(b.reviews)},"url":base+"?book="+key});
-  } else {
-    document.title = "Владимир Павлов — писатель-фантаст | Официальный сайт";
-    $("#metaDesc").content = "Официальный сайт писателя Владимира Павлова: «21 день до апокалипсиса», «Неравновесная устойчивость», «Вовкины рассказы», роман «Прозрачные». Читать на ЛитРес, купить бумагу на Ozon.";
-    $("#canonical").href = base;
-    $("#ogUrl").content = base;
-    $("#ogTitle").content = "Владимир Павлов — писатель-фантаст";
-    $("#ogDesc").content = "Романы о семье, выборе и мире, который трещит по швам. Новые главы «Прозрачных» каждые 4 дня.";
-    $("#bookSchema").textContent = "";
+  var base="https://pavlov-writer.ru/";
+  if(key){var b=BOOKS[key];
+    document.title=b.title+" — Владимир Павлов | Официальный сайт";
+    $("#metaDesc").setAttribute("content",b.title+" — Владимир Павлов. "+b.ann[0].slice(0,150));
+    $("#canonical").setAttribute("href",base+"?book="+key);
+    $("#ogUrl").setAttribute("content",base+"?book="+key);
+    $("#ogTitle").setAttribute("content",b.title+" — Владимир Павлов");
+    $("#ogDesc").setAttribute("content",b.ann[0].slice(0,160));
+    $("#bookSchema").textContent=JSON.stringify({"@context":"https://schema.org","@type":"Book","name":b.title,"author":{"@type":"Person","name":"Владимир Павлов","url":base},"inLanguage":"ru","datePublished":b.year,"numberOfPages":b.pages,"bookFormat":"https://schema.org/EBook","publisher":{"@type":"Organization","name":b.pub},"aggregateRating":{"@type":"AggregateRating","ratingValue":b.rating,"ratingCount":parseInt(b.ratings,10),"reviewCount":parseInt(b.reviews,10)},"url":base+"?book="+key});
+  }else{
+    document.title="Владимир Павлов — писатель-фантаст | Официальный сайт";
+    $("#metaDesc").setAttribute("content","Официальный сайт писателя Владимира Павлова: «21 день до апокалипсиса», «Неравновесная устойчивость», «Вовкины рассказы», роман «Прозрачные». Читать на ЛитРес, купить бумагу на Ozon.");
+    $("#canonical").setAttribute("href",base);
+    $("#ogUrl").setAttribute("content",base);
+    $("#ogTitle").setAttribute("content","Владимир Павлов — писатель-фантаст");
+    $("#ogDesc").setAttribute("content","Романы о семье, выборе и мире, который трещит по швам. Новые главы «Прозрачных» каждые 4 дня.");
+    $("#bookSchema").textContent="";
   }
 }
-
+var io;
+function observeReveals(){
+  if(io)io.disconnect();
+  io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target);}});},{threshold:.12});
+  document.querySelectorAll(".reveal:not(.visible)").forEach(function(el){io.observe(el);});
+}
 function route(){
-  const key = new URLSearchParams(location.search).get("book");
-  const valid = key && BOOKS[key];
-  if(valid){
-    $("#mainView").classList.add("hidden");
-    const bv = $("#bookView");
-    bv.classList.remove("hidden");
-    bv.innerHTML = bookPageHTML(key);
-    setMeta(key);
-    window.scrollTo(0,0);
-  } else {
-    $("#bookView").classList.add("hidden");
-    $("#bookView").innerHTML = "";
-    $("#mainView").classList.remove("hidden");
-    setMeta(null);
-  }
+  var key=new URLSearchParams(location.search).get("book");
+  var valid=key&&BOOKS[key];
+  if(valid){$("#mainView").classList.add("hidden");var bv=$("#bookView");bv.classList.remove("hidden");bv.innerHTML=bookPageHTML(key);setMeta(key);window.scrollTo(0,0);}
+  else{$("#bookView").classList.add("hidden");$("#bookView").innerHTML="";$("#mainView").classList.remove("hidden");setMeta(null);}
   observeReveals();
 }
-
-/* interactions */
-const header = $(".site-header"), burger = $("#burger"), navLinks = $("#navLinks"), toTop = $("#toTop");
-burger.addEventListener("click", ()=> navLinks.classList.toggle("open"));
-navLinks.querySelectorAll("a").forEach(a=> a.addEventListener("click", ()=> navLinks.classList.remove("open")));
-let io;
-function observeReveals(){
-  if(io) io.disconnect();
-  io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("visible"); io.unobserve(e.target);} }),{threshold:.12});
-  document.querySelectorAll(".reveal:not(.visible)").forEach(el=>io.observe(el));
-}
-const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-window.addEventListener("scroll", ()=>{
-  header.classList.toggle("scrolled", scrollY>10);
-  toTop.classList.toggle("show", scrollY>600);
-  if(!reduce){ const hb=$("#heroBg"); if(hb && !$("#mainView").classList.contains("hidden")) hb.style.transform="translateY("+ (scrollY*0.18) +"px)"; }
+var header=$(".site-header"),burger=$("#burger"),navLinks=$("#navLinks"),toTop=$("#toTop");
+burger.addEventListener("click",function(){navLinks.classList.toggle("open");});
+navLinks.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){navLinks.classList.remove("open");});});
+var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+window.addEventListener("scroll",function(){
+  header.classList.toggle("scrolled",scrollY>10);
+  toTop.classList.toggle("show",scrollY>600);
+  if(!reduce){var hb=$("#heroBg");if(hb&&!$("#mainView").classList.contains("hidden"))hb.style.transform="translateY("+(scrollY*0.18)+"px)";}
 },{passive:true});
-toTop.addEventListener("click", ()=> scrollTo({top:0,behavior: reduce?"auto":"smooth"}));
-window.addEventListener("popstate", route);
-$("#year").textContent = new Date().getFullYear();
-renderGrid();
+toTop.addEventListener("click",function(){scrollTo({top:0,behavior:reduce?"auto":"smooth"});});
+window.addEventListener("popstate",route);
+$("#year").textContent=new Date().getFullYear();
 route();
+})();
 </script>
 </body>
 </html>
