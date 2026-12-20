@@ -88,8 +88,19 @@ a{color:var(--gold2);text-decoration:none}
 @keyframes twinkle{0%,100%{opacity:.35}50%{opacity:.95}}
 .hero-content{position:relative;z-index:2;padding:140px 0 96px;max-width:780px}
 .eyebrow{font-size:.78rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:18px;text-shadow:0 1px 3px rgba(0,0,0,.7)}
-.hero h1,.bp-title{font-family:var(--serif);font-weight:800;color:#fbf8f1;text-shadow:0 1px 2px rgba(0,0,0,.9),0 3px 24px rgba(0,0,0,.65),0 0 40px rgba(232,176,75,.20)}
+.hero h1,.bp-title{font-family:var(--serif);font-weight:800;color:#fbf8f1;text-shadow:0 1px 2px rgba(0,0,0,.9),0 3px 24px rgba(0,0,0,.6)}
 .hero h1{font-size:clamp(2.7rem,7vw,4.7rem);line-height:1.07;margin-bottom:16px;letter-spacing:.01em}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .hero h1,.bp-title{
+    background-image:linear-gradient(100deg,#ffffff 0%,#f7f2e7 16%,#ffe6ad 32%,#ffffff 48%,#cfe7ff 66%,#ffffff 84%,#ffe9b8 100%);
+    background-size:220% 100%;background-position:0% 50%;
+    -webkit-background-clip:text;background-clip:text;
+    -webkit-text-fill-color:transparent;color:transparent;
+    text-shadow:none;
+    filter:drop-shadow(0 2px 8px rgba(0,0,0,.88)) drop-shadow(0 0 26px rgba(232,176,75,.22));
+    animation:shimmer 14s linear infinite}
+}
+@keyframes shimmer{0%{background-position:0% 50%}100%{background-position:220% 50%}}
 .tagline{font-family:var(--serif);font-style:italic;font-size:clamp(1.15rem,2.6vw,1.55rem);color:var(--gold2);margin-bottom:20px;text-shadow:0 1px 3px rgba(0,0,0,.75)}
 .hero-lead{color:#dfe5ef;max-width:640px;margin-bottom:34px;font-size:1.05rem;text-shadow:0 1px 3px rgba(0,0,0,.7)}
 .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:52px}
