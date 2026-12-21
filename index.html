@@ -30,7 +30,10 @@
 {"@type":"Book","name":"21 день до апокалипсиса, или Время сломанных часов","author":{"@id":"#author"},"inLanguage":"ru","datePublished":"2025","numberOfPages":160,"publisher":{"@type":"Organization","name":"Кубик"},"url":"https://pavlov-writer.ru/?book=21-den","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"164","reviewCount":"45"}},
 {"@type":"Book","name":"Неравновесная устойчивость","author":{"@id":"#author"},"inLanguage":"ru","datePublished":"2026","numberOfPages":200,"url":"https://pavlov-writer.ru/?book=neravnovesnaya","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"575","reviewCount":"93"},
 "review":{"@type":"Review","name":"Неравновесная устойчивость: исследование человечности на грани реальностей","author":{"@type":"Person","name":"Анна Процко","jobTitle":"редактор издательства «Кубик», кандидат филологических наук"},"reviewRating":{"@type":"Rating","ratingValue":"5","bestRating":"5"},"url":"https://pavlov-writer.ru/?page=review"}},
-{"@type":"Book","name":"Вовкины рассказы","author":{"@id":"#author"},"inLanguage":"ru","datePublished":"2026","numberOfPages":85,"url":"https://pavlov-writer.ru/?book=vovkiny","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"495","reviewCount":"147"}},
+{"@type":"Book","name":"Вовкины рассказы","author":{"@id":"#author"},"inLanguage":"ru","datePublished":"2026","numberOfPages":85,"url":"https://pavlov-writer.ru/?book=vovkiny","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"496","reviewCount":"147"},
+"review":[{"@type":"Review","author":{"@type":"Person","name":"Белка"},"datePublished":"2026-06-16","reviewRating":{"@type":"Rating","ratingValue":"5","bestRating":"5"},"reviewBody":"Удивительно тёплые рассказы про детство без гаджетов, но с настоящими приключениями. Отдельное удовольствие — иллюстрации. Они словно оживляют воспоминания о лете у бабушки. После каждой истории хочется обнять своих детей и рассказать им что-то из собственного детства. Очень рекомендую для детей и их родителей, которые ещё помнят вкус земляники с молоком и запах поездов дальнего следования."},
+{"@type":"Review","author":{"@type":"Person","name":"Лариса Д"},"datePublished":"2026-06-18","reviewRating":{"@type":"Rating","ratingValue":"5","bestRating":"5"},"reviewBody":"Я являюсь детским литературным критиком и давно не встречала такой качественной детской литературы, даже и придраться особо не к чему. Сюжеты все интересные, с юмором. Вовка — это психологически точный портрет ребёнка, все диалоги живые."},
+{"@type":"Review","author":{"@type":"Person","name":"Евгений Рябинин"},"datePublished":"2026-07-03","reviewRating":{"@type":"Rating","ratingValue":"5","bestRating":"5"},"reviewBody":"Интересные, душевные детские рассказы, написанные хорошим правильным русским языком. Читать очень легко, детям нравится. Рассказ про часы просто находка. То как дядя Валера учит пользоваться механическими часами — это очень грамотный педагогический приём."}]},
 {"@type":"Book","name":"Прозрачные","author":{"@id":"#author"},"inLanguage":"ru","creativeWorkStatus":"Пишется, публикуется по главам","url":"https://pavlov-writer.ru/?book=prozrachnye","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"193","reviewCount":"74"}}]}
 </script>
 <style>
@@ -186,7 +189,7 @@ h1.grad,.bp-title,.ap-name,.rv-title{font-family:var(--serif);font-weight:800;co
 .footer-row{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
 .footer-row p{font-size:.82rem;color:var(--muted)}
 .footer-links{display:flex;gap:18px;font-size:.82rem;flex-wrap:wrap}
-.stamp{font-size:.74rem;color:var(--muted);opacity:.75;margin-top:10px;width:100%}
+.stamp{font-size:.74rem;color:var(--muted);opacity:.6;margin-top:10px;width:100%}
 .to-top{position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);background:rgba(6,10,20,.92);color:var(--gold2);font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:50}
 .to-top.show{opacity:1;pointer-events:auto}
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
@@ -240,9 +243,11 @@ html.js .homeview.off{display:none}
 .sortsel:focus{outline:none;border-color:rgba(232,176,75,.55)}
 .sortsel option{background:#0c1729;color:#ece7db}
 .filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:24px;padding-bottom:20px;border-bottom:1px solid var(--line2)}
-.filter{background:rgba(255,255,255,.03);border:1px solid var(--line2);color:var(--muted2);border-radius:999px;padding:9px 18px;font-size:.86rem;font-weight:700;cursor:pointer;transition:.22s;font-family:var(--sans)}
+.filter{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.03);border:1px solid var(--line2);color:var(--muted2);border-radius:999px;padding:9px 16px;font-size:.86rem;font-weight:700;cursor:pointer;transition:.22s;font-family:var(--sans)}
 .filter:hover{border-color:rgba(232,176,75,.45);color:var(--gold2)}
 .filter.on{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1206;border-color:transparent}
+.filter .n{font-size:.74rem;font-weight:800;background:rgba(255,255,255,.09);border-radius:999px;padding:1px 8px;min-width:24px;text-align:center}
+.filter.on .n{background:rgba(26,18,6,.18)}
 .filters .count{margin-left:auto;font-size:.82rem;color:var(--muted)}
 html:not(.js) .toolbar,html:not(.js) .filters{display:none}
 .rev-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
@@ -250,9 +255,11 @@ html:not(.js) .toolbar,html:not(.js) .filters{display:none}
 .rcard::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--gold),var(--violet));opacity:.55}
 .rcard:hover{border-color:rgba(232,176,75,.42);transform:translateY(-4px);box-shadow:0 20px 46px rgba(0,0,0,.45)}
 .rcard.hide{display:none}
+.rcard.top{border-color:rgba(232,176,75,.5);background:linear-gradient(180deg,rgba(232,176,75,.10),var(--card2))}
 .rcard .top{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
 .rbook{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:800}
 .rstars{color:var(--gold);font-size:.85rem;letter-spacing:.1em}
+.topbadge{font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:#1a1206;background:linear-gradient(135deg,var(--gold2),var(--gold));border-radius:999px;padding:4px 10px;white-space:nowrap}
 .rtext{color:var(--muted2);font-size:.95rem;font-style:italic;line-height:1.7}
 html.js .rtext.clamp{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
 .rmore{align-self:flex-start;background:none;border:0;color:var(--gold2);font-weight:700;font-size:.84rem;cursor:pointer;padding:2px 0;font-family:var(--sans)}
@@ -260,16 +267,18 @@ html:not(.js) .rmore{display:none}
 .rmore:hover{text-decoration:underline}
 .rfoot{display:flex;justify-content:space-between;gap:10px;font-size:.8rem;color:var(--muted);border-top:1px solid var(--line2);padding-top:12px;margin-top:auto;flex-wrap:wrap}
 .rfoot b{color:var(--muted2)}
+.likes{color:var(--ok);font-weight:700;white-space:nowrap}
 .qcard{background:linear-gradient(180deg,rgba(143,198,255,.09),var(--card2));border:1px solid rgba(143,198,255,.28)}
 .qcard::before{background:linear-gradient(180deg,var(--ice),var(--violet))}
-.qbadge{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ice);font-weight:800;border:1px solid rgba(143,198,255,.4);border-radius:999px;padding:4px 10px}
-.vov-panel{margin-top:26px;border:1px solid rgba(143,198,255,.3);border-radius:18px;padding:26px;background:linear-gradient(135deg,rgba(143,198,255,.08),rgba(232,176,75,.05))}
-.vov-head{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-bottom:18px}
-.vov-head img{width:74px;aspect-ratio:2/3;object-fit:cover;border-radius:8px;border:1px solid rgba(143,198,255,.3)}
-.vov-head h3{font-family:var(--serif);font-size:1.3rem;color:#f4f0e6;margin-bottom:4px}
-.vov-head p{font-size:.86rem;color:var(--muted2)}
+.qbadge{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ice);font-weight:800;border:1px solid rgba(143,198,255,.4);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.book-panel{border:1px solid rgba(143,198,255,.3);border-radius:18px;padding:26px;background:linear-gradient(135deg,rgba(143,198,255,.08),rgba(232,176,75,.05))}
+.bp-head{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.bp-head img{width:74px;aspect-ratio:2/3;object-fit:cover;border-radius:8px;border:1px solid rgba(143,198,255,.3)}
+.bp-head h4{font-family:var(--serif);font-size:1.2rem;color:#f4f0e6;margin-bottom:4px}
+.bp-head p{font-size:.86rem;color:var(--muted2);max-width:460px}
 .empty{border:1px dashed var(--line2);border-radius:16px;padding:34px;text-align:center;color:var(--muted)}
 .empty b{display:block;font-family:var(--serif);font-size:1.2rem;color:#f0ece2;margin-bottom:8px}
+.hidden{display:none!important}
 .rev-cta{margin-top:32px;display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:center;text-align:center;border:1px dashed rgba(232,176,75,.4);border-radius:18px;padding:28px;background:linear-gradient(135deg,rgba(232,176,75,.07),rgba(143,198,255,.05))}
 .rev-cta p{color:var(--muted);font-size:.92rem;max-width:520px}
 .more-wrap{text-align:center;margin-top:26px}
@@ -463,7 +472,7 @@ html:not(.js) .more-wrap{display:none}
           <h3 class="book-title"><a href="#book-vovkiny" data-page="book-vovkiny">Вовкины рассказы</a></h3>
           <p class="book-meta">2026 · 6+ · 85 стр. · 42 иллюстрации</p>
           <p class="book-ann">Добрые поучительные истории о мальчике Вовке: первый стыд, неловкая ложь, страх расставания и радость примирения. Мама, которая объясняет не крича, и папа, который верит даже после обмана.</p>
-          <p class="book-rating">★ 5,0 · 495 оценок · 147 отзывов</p>
+          <p class="book-rating">★ 5,0 · 496 оценок · 147 отзывов</p>
           <div class="book-actions">
             <a class="btn btn-gold" href="https://www.litres.ru/book/vladimir-pavlov-33933053/vovkiny-rasskazy-74050561/" target="_blank" rel="noopener noreferrer">Читать на ЛитРес · 199 ₽</a>
             <a class="btn btn-ghost" href="https://vk.com/im?sel=770967" target="_blank" rel="noopener noreferrer">Заказать бумажную книгу</a>
@@ -501,15 +510,15 @@ html:not(.js) .more-wrap{display:none}
         <p class="rtext">«Очень понравился роман Павлова. Это умная интеллектуальная философская фантастика, написанная красивым языком метафор. Герои идеально прописаны, им сопереживаешь… Отдельно отмечу главу „Синяя коробочка“, это уровень Антон Палыча или Фёдора Михайловича, не меньше. Финал суперский, я честно не ожидал».</p>
         <div class="rfoot"><b>читатель ЛитРес</b><span>23 июля 2026</span></div>
       </article>
-      <article class="rcard">
-        <div class="top"><span class="rbook">21 день до апокалипсиса</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«Не особенно люблю апокалиптические сюжеты, но название меня заинтересовало. Могу сказать, что автору удалось втянуть меня в чтение… Любопытное переплетение историй. И важно, что в героях есть вера и стремление жить, что упадничество не берёт верх».</p>
-        <div class="rfoot"><b>читатель ЛитРес</b><span>20 июня 2026</span></div>
+      <article class="rcard top">
+        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="topbadge">Топ-отзыв</span></div>
+        <p class="rtext">«Удивительно тёплые рассказы про детство без гаджетов, но с настоящими приключениями. Отдельное удовольствие — иллюстрации. Они словно оживляют воспоминания о лете у бабушки. После каждой истории хочется обнять своих детей и рассказать им что-то из собственного детства».</p>
+        <div class="rfoot"><b>Белка</b><span>16 июня 2026 · <span class="likes">62 лайка</span></span></div>
       </article>
-      <article class="rcard qcard">
-        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="qbadge">Цитата из книги</span></div>
-        <p class="rtext">«— Я знаю, что не специально, — сказал папа тихо. — Но нечаянно — это не значит, что можно не расстраиваться. Ты торопился, ты вертелся, ты отвлёкся на попугая. А надо было быть внимательным».</p>
-        <div class="rfoot"><b>495 оценок · 147 отзывов</b><span>★ 5,0 на ЛитРес</span></div>
+      <article class="rcard">
+        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Я являюсь детским литературным критиком и давно не встречала такой качественной детской литературы, даже и придраться особо не к чему. Сюжеты все интересные, с юмором. Вовка — это психологически точный портрет ребёнка, все диалоги живые».</p>
+        <div class="rfoot"><b>Лариса Д</b><span>18 июня 2026 · <span class="likes">20 лайков</span></span></div>
       </article>
     </div>
     <div class="rev-cta">
@@ -548,7 +557,7 @@ html:not(.js) .more-wrap{display:none}
     <p class="section-sub reveal">Что происходит прямо сейчас — и где об авторе пишут.</p>
     <div class="news-grid">
       <div class="news-list reveal">
-        <div class="news-item"><p class="news-date">22 декабря 2026</p><h3>На сайте открылись разделы «Отзывы», «Рецензия» и «Об авторе»</h3><p>Собраны отзывы читателей ЛитРес и опубликована полная рецензия редактора издательства «Кубик» Анны Процко на роман «Неравновесная устойчивость».</p></div>
+        <div class="news-item"><p class="news-date">22 декабря 2026</p><h3>В разделе «Отзывы» — 19 читательских отзывов о трёх книгах</h3><p>Добавлены отзывы родителей и детского литературного критика о «Вовкиных рассказах». Все тексты приведены полностью, с датами и числом лайков на ЛитРес.</p></div>
         <div class="news-item"><p class="news-date">20 декабря 2026</p><h3>«Неравновесная устойчивость»: 575 оценок и 93 отзыва</h3><p>Средняя оценка 5,0. Спасибо каждому, кто читает, оценивает и оставляет отзывы.</p></div>
         <div class="news-item"><p class="news-date">16 декабря 2026</p><h3>«Неравновесная устойчивость» — на ЛитРес</h3><p>Роман доступен как эксклюзив ЛитРес: 200 страниц интеллектуальной фантастики.</p></div>
         <div class="news-item"><p class="news-date">15 декабря 2026</p><h3>«Прозрачные»: уже 11 глав</h3><p>80 из ~300 страниц написано. Новая глава выходит каждые 4 дня.</p></div>
@@ -689,120 +698,160 @@ html:not(.js) .more-wrap{display:none}
       <div>
         <p class="kicker">Голоса читателей</p>
         <h1 class="rv-title">Отзывы читателей</h1>
-        <p class="rev-lead">Настоящие отзывы с ЛитРес — полностью, без правок и без отбора «поудобнее». Роман «Прозрачные» ещё пишется, поэтому его отклики живут на странице книги, а не в общей ленте.</p>
+        <p class="rev-lead">Девятнадцать отзывов о трёх изданных книгах — полностью, без правок и без отбора «поудобнее». Роман «Прозрачные» ещё пишется, поэтому его отклики живут на странице книги, а не в общей ленте.</p>
       </div>
       <a class="btn btn-ghost" href="#review-page" data-page="review-page">Рецензия редактора →</a>
     </div>
     <div class="score-row">
       <a class="score" href="#book-neravnovesnaya" data-page="book-neravnovesnaya"><b>5,0</b><div class="stars">★★★★★</div><span>Неравновесная устойчивость</span><small>575 оценок · 93 отзыва</small></a>
       <a class="score" href="#book-21-den" data-page="book-21-den"><b>5,0</b><div class="stars">★★★★★</div><span>21 день до апокалипсиса</span><small>164 оценки · 45 отзывов</small></a>
-      <a class="score" href="#book-vovkiny" data-page="book-vovkiny"><b>5,0</b><div class="stars">★★★★★</div><span>Вовкины рассказы</span><small>495 оценок · 147 отзывов</small></a>
+      <a class="score" href="#book-vovkiny" data-page="book-vovkiny"><b>5,0</b><div class="stars">★★★★★</div><span>Вовкины рассказы</span><small>496 оценок · 147 отзывов</small></a>
     </div>
     <a class="pro-card" href="#review-page" data-page="review-page">
       <img src="images/cover-neravnovesnaya.jpg" alt="Рецензия на роман «Неравновесная устойчивость»" loading="lazy">
       <div><p class="k">Профессиональная рецензия</p><h3>Неравновесная устойчивость: исследование человечности на грани реальностей</h3><p>Анна Процко — редактор издательства «Кубик», кандидат филологических наук</p><span class="go">Читать рецензию целиком →</span></div>
     </a>
     <div class="toolbar">
-      <label class="search"><input type="search" id="revSearch" placeholder="Поиск по отзывам: финал, слог, дети, наука…" aria-label="Поиск по отзывам"><span class="ico">⌕</span></label>
+      <label class="search"><input type="search" id="revSearch" placeholder="Поиск по отзывам: часы, юмор, психология, финал…" aria-label="Поиск по отзывам"><span class="ico">⌕</span></label>
       <select class="sortsel" id="revSort" aria-label="Сортировка отзывов">
         <option value="new">Сначала новые</option>
+        <option value="likes">Сначала популярные</option>
         <option value="long">Сначала подробные</option>
         <option value="short">Сначала короткие</option>
       </select>
     </div>
     <div class="filters" id="revFilters">
-      <button class="filter on" data-f="all">Все книги</button>
-      <button class="filter" data-f="neravnovesnaya">Неравновесная устойчивость</button>
-      <button class="filter" data-f="21-den">21 день до апокалипсиса</button>
-      <button class="filter" data-f="vovkiny">Вовкины рассказы</button>
+      <button class="filter on" data-f="all">Все книги <span class="n">19</span></button>
+      <button class="filter" data-f="neravnovesnaya">Неравновесная устойчивость <span class="n">6</span></button>
+      <button class="filter" data-f="21-den">21 день до апокалипсиса <span class="n">5</span></button>
+      <button class="filter" data-f="vovkiny">Вовкины рассказы <span class="n">8</span></button>
       <span class="count" id="revCount"></span>
     </div>
     <div class="rev-grid" id="revGrid">
-      <article class="rcard" data-book="neravnovesnaya" data-order="6" data-len="1400">
+
+      <article class="rcard" data-book="neravnovesnaya" data-order="11" data-len="1400" data-likes="0">
         <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
         <p class="rtext clamp">«„Неравновесная устойчивость“ — вторая книга Владимира Павлова, оказавшаяся в моих руках. Первым знакомством с автором был „21 день до апокалипсиса“, и сразу обращает на себя внимание большой шаг в части проработки сюжета и персонажей. Если первая книга воспринималась как сборник новелл, то здесь мы уже имеем дело с полноценным произведением большого формата. Особо хочу отметить стиль повествования — без многословных описаний, но при этом ёмкий, без заезженных оборотов. Чувствуется кропотливая работа с редактором. На первых страницах несколько удивляет показательная „идеальность“ окружающего мира, но, поверьте, это неспроста. Персонажи — проработка характеров на должном уровне, сюжет развивается стремительно. В части научной составляющей автор явно хорошо разбирается в предмете, физическими терминами оперирует грамотно, не наобум. Что касается финала — с самого начала подозревал, что автор придумает что-нибудь эдакое. И не ошибся) В целом книга производит сугубо положительное впечатление, хочется перечитать, а потом потребовать добавки».</p>
         <button class="rmore">Читать полностью ↓</button>
         <div class="rfoot"><b>Megafon_5419</b><span>16 июня 2026 · ЛитРес</span></div>
       </article>
-      <article class="rcard" data-book="neravnovesnaya" data-order="10" data-len="800">
+
+      <article class="rcard" data-book="neravnovesnaya" data-order="27" data-len="800" data-likes="0">
         <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
         <p class="rtext clamp">«Очень понравился роман Павлова. Это умная интеллектуальная философская фантастика, написанная красивым языком метафор. Герои идеально прописаны, им сопереживаешь, злодеи получились душевные, им сопереживаешь. Есть некоторые нестыковки по сюжету, но он реально сложный и действие происходит в трёх локациях. Идея с профессором в ангаре интересная, получается Кузьминский это всё и заварил — сильно! Отдельно отмечу главу „Синяя коробочка“, это уровень Антон Палыча или Фёдора Михайловича, не меньше. Финал суперский, я честно не ожидал. Больно после такого финала, но теперь хочу продолжения: что там Громов, как Братислав с новой семьёй и в новом мире уживается? В общем книга зацепила, некоторые главы перечитал несколько раз».</p>
         <button class="rmore">Читать полностью ↓</button>
         <div class="rfoot"><b>читатель ЛитРес</b><span>23 июля 2026 · ЛитРес</span></div>
       </article>
-      <article class="rcard" data-book="neravnovesnaya" data-order="8" data-len="1100">
+
+      <article class="rcard" data-book="neravnovesnaya" data-order="26" data-len="1100" data-likes="0">
         <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
         <p class="rtext clamp">«Это вторая книга Владимира Павлова, которую я прочитал буквально на одном дыхании. Сюжет книги прямо-таки засосал моё воображение, которое погрузило меня в параллельные варианты того мира, в котором изначально находились герои. Вместе с героями я побывал в одном из параллельных миров, где золото ничего не стоит и из него делают сковородки и различную кухонную посуду. Кстати, на сковородке из золота отлично получается жареная картошечка. Конечно, в книге есть и тяжёлые моменты, например в 26-й главе. Даже мне было трудно её читать, поскольку сознание находится рядом с умирающим мальчиком Мироном. А финал книги — это просто шок. Я несколько дней ходил с „выключенным“ сознанием, у меня не было ни мыслей, ни слов, ни эмоций. Отзыв решил написать спустя месяц после прочтения. Книга не отпускает. Очень рекомендую к прочтению „Неравновесную устойчивость“ и „21 день до апокалипсиса“ не только любителям фантастики».</p>
         <button class="rmore">Читать полностью ↓</button>
         <div class="rfoot"><b>читатель ЛитРес</b><span>7 июля 2026 · ЛитРес</span></div>
       </article>
-      <article class="rcard" data-book="neravnovesnaya" data-order="5" data-len="620">
+
+      <article class="rcard" data-book="neravnovesnaya" data-order="10" data-len="620" data-likes="0">
         <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
         <p class="rtext">«„Неравновесная устойчивость“ — очень интересная и необычная научно-фантастическая книга. Автор удачно сочетает сложные научные идеи с трогательной историей о дружбе, семье и самопожертвовании. Сюжет захватывает с первых страниц: загадочный фотоаппарат, параллельные миры и непростой выбор героев заставляют постоянно задумываться о последствиях своих решений. Особенно понравилось, что за фантастическими событиями скрываются глубокие размышления о реальности, ответственности и любви к близким. Книга оставляет сильное впечатление и ещё долго не выходит из головы. Рекомендую всем любителям умной фантастики».</p>
         <div class="rfoot"><b>astery</b><span>15 июня 2026 · ЛитРес</span></div>
       </article>
-      <article class="rcard" data-book="neravnovesnaya" data-order="7" data-len="230">
+
+      <article class="rcard" data-book="neravnovesnaya" data-order="23" data-len="230" data-likes="0">
         <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
         <p class="rtext">«Чтобы скрасить серые будни, по рекомендации друзей ознакомилась с книгой. Понравился приятный слог автора, и постепенно погрузилась в происходящее. Часто останавливалась по мере чтения и задумывалась. Вышло чётко».</p>
         <div class="rfoot"><b>читатель ЛитРес</b><span>26 июня 2026 · ЛитРес</span></div>
       </article>
-      <article class="rcard" data-book="neravnovesnaya" data-order="4" data-len="160">
+
+      <article class="rcard" data-book="neravnovesnaya" data-order="5" data-len="160" data-likes="0">
         <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
         <p class="rtext">«„Неравновесная устойчивость“ — это фантастика, которая заставляет думать. Идея с фотоаппаратом цепляет сразу, а дальше сюжет только набирает обороты».</p>
         <div class="rfoot"><b>читатель ЛитРес</b><span>2026 · ЛитРес</span></div>
       </article>
-      <article class="rcard" data-book="21-den" data-order="9" data-len="250">
+
+      <article class="rcard" data-book="21-den" data-order="21" data-len="250" data-likes="0">
         <div class="top"><span class="rbook">21 день до апокалипсиса</span><span class="rstars">★★★★★</span></div>
         <p class="rtext">«Интересные фантастические рассказы от нового автора. Павлов пишет очень образно, интересно. Читается очень легко. Захватывает с главы третьей. Все три рассказа понравились. Видел, что вышли ещё книги у этого автора, обязательно прочту».</p>
         <div class="rfoot"><b>читатель ЛитРес</b><span>22 июня 2026 · ЛитРес</span></div>
       </article>
-      <article class="rcard" data-book="21-den" data-order="3" data-len="200">
+
+      <article class="rcard" data-book="21-den" data-order="20" data-len="200" data-likes="0">
         <div class="top"><span class="rbook">21 день до апокалипсиса</span><span class="rstars">★★★★★</span></div>
         <p class="rtext">«Слышала о ней на тематическом форуме и решила ознакомиться. Понравился приятный слог автора, и оперативно погрузилась в происходящее. Живые герои доставили кучу эмоций, получила кайф».</p>
         <div class="rfoot"><b>читатель ЛитРес</b><span>20 июня 2026 · ЛитРес</span></div>
       </article>
-      <article class="rcard" data-book="21-den" data-order="2" data-len="330">
+
+      <article class="rcard" data-book="21-den" data-order="19" data-len="330" data-likes="0">
         <div class="top"><span class="rbook">21 день до апокалипсиса</span><span class="rstars">★★★★★</span></div>
         <p class="rtext">«Не особенно люблю апокалиптические сюжеты, но название меня заинтересовало. Могу сказать, что автору удалось втянуть меня в чтение. Интересно. Не просто увлекательно, но и по-настоящему проникаешься. Любопытное переплетение историй. И важно, что в героях есть вера и стремление жить, что упадничество не берёт верх».</p>
         <div class="rfoot"><b>читатель ЛитРес</b><span>20 июня 2026 · ЛитРес</span></div>
       </article>
-      <article class="rcard" data-book="21-den" data-order="1" data-len="210">
+
+      <article class="rcard" data-book="21-den" data-order="17" data-len="210" data-likes="0">
         <div class="top"><span class="rbook">21 день до апокалипсиса</span><span class="rstars">★★★★★</span></div>
         <p class="rtext">«У автора классный слог, книга так легко читается, очень интересно, не пресно, главные герои и в целом сам сюжет мне понравились. Точно планирую новые книги автора тоже брать во внимание)»</p>
         <div class="rfoot"><b>читатель ЛитРес</b><span>19 июня 2026 · ЛитРес</span></div>
       </article>
-      <article class="rcard" data-book="21-den" data-order="0" data-len="260">
+
+      <article class="rcard" data-book="21-den" data-order="16" data-len="260" data-likes="0">
         <div class="top"><span class="rbook">21 день до апокалипсиса</span><span class="rstars">★★★★★</span></div>
         <p class="rtext">«Очень интересные фантастические рассказы от нового автора. Раньше Павлова нигде на ЛитРес не встречал. Пишет красочно и легко, читать интересно. Гею он классную придумал. Братиславу очень сопереживаешь. Мне понравилось, ценить жизнь начинаешь».</p>
         <div class="rfoot"><b>читатель ЛитРес</b><span>19 июня 2026 · ЛитРес</span></div>
       </article>
-      <article class="rcard qcard" data-book="vovkiny" data-order="12" data-len="420">
-        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="qbadge">Цитата из книги</span></div>
-        <p class="rtext">«По дороге Вовка всё время держал руку в кармане. Часы были прохладные, гладкие. Он сжимал их, и внутри опять разгоралось то противное щекотное чувство. А потом его осенило, как молния: „Мама же спросит, откуда они! Я скажу — нашёл. Где нашёл? Ну… на поле!“ И тут, проходя через большое футбольное поле, где трава уже пожелтела, а кое-где валялись старые бумажки, Вовка разыграл целый спектакль».</p>
-        <div class="rfoot"><b>Вовкины рассказы · 6+</b><span>85 стр. · 42 иллюстрации</span></div>
+
+      <article class="rcard top" data-book="vovkiny" data-order="12" data-len="430" data-likes="62">
+        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="topbadge">Топ-отзыв · 62</span></div>
+        <p class="rtext">«Удивительно тёплые рассказы про детство без гаджетов, но с настоящими приключениями. Отдельное удовольствие — иллюстрации. Они словно оживляют воспоминания о лете у бабушки. После каждой истории хочется обнять своих детей и рассказать им что-то из собственного детства. Очень рекомендую для детей и их родителей, которые ещё помнят вкус земляники с молоком и запах поездов дальнего следования».</p>
+        <div class="rfoot"><b>Белка</b><span>16 июня 2026 · ЛитРес · <span class="likes">62 лайка</span></span></div>
       </article>
-      <article class="rcard qcard" data-book="vovkiny" data-order="11" data-len="330">
-        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="qbadge">Цитата из книги</span></div>
-        <p class="rtext">«— …я нечаянно… — прошептал он. Папа долго молчал. Потом встал, подошёл к Вовке и положил ему руку на плечо. Рука была тяжёлая и тёплая. — Я знаю, что не специально, — сказал папа тихо. — Но нечаянно — это не значит, что можно не расстраиваться. Ты торопился, ты вертелся, ты отвлёкся на попугая. А надо было быть внимательным».</p>
-        <div class="rfoot"><b>Вовкины рассказы · 6+</b><span>текст и аудио</span></div>
+
+      <article class="rcard" data-book="vovkiny" data-order="18" data-len="240" data-likes="27">
+        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Я уж начал было подумывать, что хорошие детские писатели остались в советском прошлом. Эта книга заставила пересмотреть данный взгляд. Красивое оформление, качественные, интересные подрастающим детям рассказы. Полезная книга».</p>
+        <div class="rfoot"><b>sn043328</b><span>19 июня 2026 · ЛитРес · <span class="likes">27 лайков</span></span></div>
       </article>
+
+      <article class="rcard" data-book="vovkiny" data-order="15" data-len="260" data-likes="20">
+        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Я являюсь детским литературным критиком и давно не встречала такой качественной детской литературы, даже и придраться особо не к чему. Сюжеты все интересные, с юмором. Вовка — это психологически точный портрет ребёнка, все диалоги живые».</p>
+        <div class="rfoot"><b>Лариса Д</b><span>18 июня 2026 · ЛитРес · <span class="likes">20 лайков</span></span></div>
+      </article>
+
+      <article class="rcard" data-book="vovkiny" data-order="22" data-len="250" data-likes="19">
+        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Интересная детская книга. Автор удивительно тонко уловил детскую психологию, описав знакомые каждому ситуации с любовью и юмором. Истории Вовки это не нравоучения, а тёплые беседы по душам. Рекомендую всем родителям для уютного чтения».</p>
+        <div class="rfoot"><b>Светлана Орлова</b><span>22 июня 2026 · ЛитРес · <span class="likes">19 лайков</span></span></div>
+      </article>
+
+      <article class="rcard" data-book="vovkiny" data-order="25" data-len="270" data-likes="18">
+        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Интересные, душевные детские рассказы, написанные хорошим правильным русским языком. Читать очень легко, детям нравится. Рассказ про часы просто находка. То как дядя Валера учит пользоваться механическими часами — это очень грамотный педагогический приём».</p>
+        <div class="rfoot"><b>Евгений Рябинин</b><span>3 июля 2026 · ЛитРес · <span class="likes">18 лайков</span></span></div>
+      </article>
+
+      <article class="rcard" data-book="vovkiny" data-order="13" data-len="290" data-likes="5">
+        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Наконец-то появился добротный детский писатель. Автор который интересно и просто, доступно пишет и который знает детскую психологию. Очень достоверно прописаны дети, и их диалоги, особенно Вовка, его взросление. Обязательно к прочтению в детских учреждениях и каждому родителю».</p>
+        <div class="rfoot"><b>Ксения Иванова</b><span>17 июня 2026 · ЛитРес · <span class="likes">5 лайков</span></span></div>
+      </article>
+
+      <article class="rcard" data-book="vovkiny" data-order="14" data-len="300" data-likes="5">
+        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Совершенно потрясающая книга! Эти рассказы словно возвращают в детство, когда не было гаджетов, а жизнь была настоящим приключением. Иллюстрации очень милые и создают атмосферу. Каждый рассказ напоминает о летнем времени у бабушки, хочется делиться с детьми своими историческими моментами!»</p>
+        <div class="rfoot"><b>Иванна Хлопина</b><span>17 июня 2026 · ЛитРес · <span class="likes">5 лайков</span></span></div>
+      </article>
+
+      <article class="rcard" data-book="vovkiny" data-order="24" data-len="350" data-likes="3">
+        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Отличная книга, которая затягивает с первых страниц. Автор по-настоящему понимает детскую психологию. Истории про Вовку живые, честные и без лишнего занудства. Это добрые и поучительные рассказы о самом важном. Искренне рекомендую всем родителям и учителям для совместного чтения с детьми — отличный повод поговорить по душам и просто посмеяться».</p>
+        <div class="rfoot"><b>Виктория</b><span>27 июня 2026 · ЛитРес · <span class="likes">3 лайка</span></span></div>
+      </article>
+
     </div>
     <div class="empty hidden" id="revEmpty"><b>Ничего не нашлось</b>Попробуйте другое слово или снимите фильтр по книге.</div>
     <div class="more-wrap"><button class="btn btn-ghost" id="revMore">Показать ещё</button></div>
-    <div class="vov-panel">
-      <div class="vov-head">
-        <img src="images/cover-vovka.jpg" alt="Обложка «Вовкиных рассказов»" loading="lazy">
-        <div>
-          <h3>Вовкины рассказы — 147 отзывов на ЛитРес</h3>
-          <p>★ 5,0 · 495 оценок · текст и аудио · 6+ · 42 иллюстрации. Родители пишут о чтении вслух, о разговорах после глав и о том, что книги не поучают, а объясняют.</p>
-        </div>
-        <a class="btn btn-gold btn-sm" href="https://www.litres.ru/book/vladimir-pavlov-33933053/vovkiny-rasskazy-74050561/reviews/" target="_blank" rel="noopener noreferrer">Читать все 147 отзывов</a>
-      </div>
-      <p style="color:var(--muted);font-size:.9rem">Полные тексты отзывов хранятся на ЛитРес — там же можно оставить свой.Above на сайте приведены подлинные цитаты из книги, чтобы было понятно, о чём эти разговоры.</p>
-    </div>
     <div class="rev-cta">
       <p>Прочитали книгу? Расскажите о ней на ЛитРес — автор читает все отзывы и отвечает.</p>
-      <a class="btn btn-gold" href="https://www.litres.ru/book/vladimir-pavlov-33933053/neravnovesnaia-ustoichivost-75266478/reviews/" target="_blank" rel="noopener noreferrer">Оставить отзыв</a>
+      <a class="btn btn-gold" href="https://www.litres.ru/book/vladimir-pavlov-33933053/vovkiny-rasskazy-74050561/reviews/" target="_blank" rel="noopener noreferrer">Оставить отзыв</a>
       <a class="btn btn-ghost" href="/#books" data-section="books">Выбрать книгу</a>
     </div>
   </div>
@@ -944,7 +993,7 @@ html:not(.js) .more-wrap{display:none}
         <p class="bp-series">Детям и родителям</p>
         <h1 class="bp-title">Вовкины рассказы</h1>
         <p class="bp-meta">2026 · 6+ · 85 стр. · 42 иллюстрации · текст и аудио</p>
-        <p class="bp-rating">★ 5,0 · 495 оценок · 147 отзывов на ЛитРес</p>
+        <p class="bp-rating">★ 5,0 · 496 оценок · 147 отзывов на ЛитРес</p>
         <div class="bp-ann">
           <p>Добрые поучительные истории о мальчике Вовке: первый стыд, неловкая ложь, страх расставания и радость примирения. В этих историях нет «правильных» детей и идеальных взрослых.</p>
           <p>Зато есть живые, тёплые отношения: мама, которая объясняет не крича, папа, который верит даже после обмана, и бабушка, чья мудрость мягче любых нравоучений. Для чтения вслух и разговоров по душам — без нотаций, с юмором и уважением к маленькому человеку.</p>
@@ -952,23 +1001,48 @@ html:not(.js) .more-wrap{display:none}
         <div class="actions">
           <a class="btn btn-gold" href="https://www.litres.ru/book/vladimir-pavlov-33933053/vovkiny-rasskazy-74050561/" target="_blank" rel="noopener noreferrer">Читать на ЛитРес · 199 ₽</a>
           <a class="btn btn-ghost" href="https://vk.com/im?sel=770967" target="_blank" rel="noopener noreferrer">Заказать бумажную книгу</a>
-          <a class="btn btn-ghost" href="#reviews-page" data-page="reviews-page">Отзывы читателей</a>
+          <a class="btn btn-ghost" href="#reviews-page" data-page="reviews-page">Все отзывы</a>
         </div>
         <div class="bp-block">
-          <h3>Отзывы родителей и читателей</h3>
-          <div class="vov-panel" style="margin-top:0">
-            <div class="vov-head">
+          <h3>Что говорят читатели</h3>
+          <div class="rev-grid">
+            <article class="rcard top">
+              <div class="top"><span class="rbook">Вовкины рассказы</span><span class="topbadge">Топ-отзыв · 62</span></div>
+              <p class="rtext">«Удивительно тёплые рассказы про детство без гаджетов, но с настоящими приключениями. Отдельное удовольствие — иллюстрации. Они словно оживляют воспоминания о лете у бабушки. После каждой истории хочется обнять своих детей и рассказать им что-то из собственного детства. Очень рекомендую для детей и их родителей, которые ещё помнят вкус земляники с молоком и запах поездов дальнего следования».</p>
+              <div class="rfoot"><b>Белка</b><span>16 июня 2026 · <span class="likes">62 лайка</span></span></div>
+            </article>
+            <article class="rcard">
+              <div class="top"><span class="rbook">Вовкины рассказы</span><span class="rstars">★★★★★</span></div>
+              <p class="rtext">«Я являюсь детским литературным критиком и давно не встречала такой качественной детской литературы, даже и придраться особо не к чему. Сюжеты все интересные, с юмором. Вовка — это психологически точный портрет ребёнка, все диалоги живые».</p>
+              <div class="rfoot"><b>Лариса Д</b><span>18 июня 2026 · <span class="likes">20 лайков</span></span></div>
+            </article>
+            <article class="rcard">
+              <div class="top"><span class="rbook">Вовкины рассказы</span><span class="rstars">★★★★★</span></div>
+              <p class="rtext">«Интересные, душевные детские рассказы, написанные хорошим правильным русским языком. Читать очень легко, детям нравится. Рассказ про часы просто находка. То как дядя Валера учит пользоваться механическими часами — это очень грамотный педагогический приём».</p>
+              <div class="rfoot"><b>Евгений Рябинин</b><span>3 июля 2026 · <span class="likes">18 лайков</span></span></div>
+            </article>
+            <article class="rcard">
+              <div class="top"><span class="rbook">Вовкины рассказы</span><span class="rstars">★★★★★</span></div>
+              <p class="rtext">«Истории Вовки это не нравоучения, а тёплые беседы по душам. Автор удивительно тонко уловил детскую психологию, описав знакомые каждому ситуации с любовью и юмором. Рекомендую всем родителям для уютного чтения».</p>
+              <div class="rfoot"><b>Светлана Орлова</b><span>22 июня 2026 · <span class="likes">19 лайков</span></span></div>
+            </article>
+          </div>
+          <div class="book-panel" style="margin-top:20px">
+            <div class="bp-head">
               <img src="images/cover-vovka.jpg" alt="Обложка «Вовкиных рассказов»" loading="lazy">
               <div>
-                <h3>147 отзывов · рейтинг 5,0</h3>
-                <p>495 оценок на ЛитРес. Родители пишут о чтении вслух перед сном, о разговорах после каждой истории и о том, что книга объясняет, а не поучает.</p>
+                <h4>147 отзывов · рейтинг 5,0</h4>
+                <p>496 оценок на ЛитРес. Родители пишут о чтении вслух перед сном, о разговорах после каждой истории и о том, что книга объясняет, а не поучает.</p>
               </div>
-              <a class="btn btn-gold btn-sm" href="https://www.litres.ru/book/vladimir-pavlov-33933053/vovkiny-rasskazy-74050561/reviews/" target="_blank" rel="noopener noreferrer">Читать все отзывы</a>
+              <a class="btn btn-gold btn-sm" href="https://www.litres.ru/book/vladimir-pavlov-33933053/vovkiny-rasskazy-74050561/reviews/" target="_blank" rel="noopener noreferrer">Читать все 147 отзывов</a>
             </div>
           </div>
-          <div class="rev-grid" style="margin-top:20px">
-            <article class="rcard qcard"><div class="top"><span class="rbook">Цитата из книги</span><span class="qbadge">Глава о часах</span></div><p class="rtext">«По дороге Вовка всё время держал руку в кармане. Часы были прохладные, гладкие… А потом его осенило, как молния: „Мама же спросит, откуда они! Я скажу — нашёл. Где нашёл? Ну… на поле!“»</p><div class="rfoot"><b>Вовкины рассказы</b><span>6+ · 85 стр.</span></div></article>
-            <article class="rcard qcard"><div class="top"><span class="rbook">Цитата из книги</span><span class="qbadge">Разговор с папой</span></div><p class="rtext">«— Я знаю, что не специально, — сказал папа тихо. — Но нечаянно — это не значит, что можно не расстраиваться. Ты торопился, ты вертелся, ты отвлёкся на попугая. А надо было быть внимательным».</p><div class="rfoot"><b>Вовкины рассказы</b><span>текст и аудио</span></div></article>
+        </div>
+        <div class="bp-block">
+          <h3>Цитаты из книги</h3>
+          <div class="rev-grid">
+            <article class="rcard qcard"><div class="top"><span class="rbook">Вовкины рассказы</span><span class="qbadge">Глава о часах</span></div><p class="rtext">«По дороге Вовка всё время держал руку в кармане. Часы были прохладные, гладкие. Он сжимал их, и внутри опять разгоралось то противное щекотное чувство. А потом его осенило, как молния: „Мама же спросит, откуда они! Я скажу — нашёл. Где нашёл? Ну… на поле!“ И тут, проходя через большое футбольное поле, где трава уже пожелтела, а кое-где валялись старые бумажки, Вовка разыграл целый спектакль».</p><div class="rfoot"><b>Вовкины рассказы</b><span>6+ · 85 стр.</span></div></article>
+            <article class="rcard qcard"><div class="top"><span class="rbook">Вовкины рассказы</span><span class="qbadge">Разговор с папой</span></div><p class="rtext">«— …я нечаянно… — прошептал он. Папа долго молчал. Потом встал, подошёл к Вовке и положил ему руку на плечо. Рука была тяжёлая и тёплая. — Я знаю, что не специально, — сказал папа тихо. — Но нечаянно — это не значит, что можно не расстраиваться. Ты торопился, ты вертелся, ты отвлёкся на попугая. А надо было быть внимательным».</p><div class="rfoot"><b>Вовкины рассказы</b><span>текст и аудио</span></div></article>
           </div>
         </div>
         <div class="bp-block">
@@ -1006,11 +1080,11 @@ html:not(.js) .more-wrap{display:none}
         </div>
         <div class="bp-block">
           <h3>Отклики читателей</h3>
-          <div class="vov-panel" style="margin-top:0;border-color:rgba(143,198,255,.35)">
-            <div class="vov-head">
+          <div class="book-panel">
+            <div class="bp-head">
               <img src="images/cover-prozrachnye.jpg" alt="Обложка романа «Прозрачные»" loading="lazy">
               <div>
-                <h3>74 отзыва · 193 оценки · 230 читателей следят</h3>
+                <h4>74 отзыва · 193 оценки · 230 читателей следят</h4>
                 <p>Роман ещё пишется, поэтому отклики собраны здесь, на странице книги, а не в общей ленте отзывов. Новая глава выходит каждые четыре дня — читатели голосуют и комментируют прямо на ЛитРес.</p>
               </div>
               <a class="btn btn-ice btn-sm" href="https://www.litres.ru/book/vladimir-pavlov-33933053/prozrachnye-74709523/reviews/" target="_blank" rel="noopener noreferrer">Читать отклики</a>
@@ -1046,7 +1120,7 @@ html:not(.js) .more-wrap{display:none}
       <a href="https://vk.com/pav_love31" target="_blank" rel="noopener noreferrer">ВК</a>
       <a href="https://www.litres.ru/author/vladimir-pavlov-33933053/" target="_blank" rel="noopener noreferrer">ЛитРес</a>
     </div>
-    <p class="stamp">Версия сайта: 22 декабря 2026 · исправлена навигация по разделам, добавлены отзывы «Вовкиных рассказов»</p>
+    <p class="stamp">Версия сайта: 22 декабря 2026</p>
   </div>
 </footer>
 <button class="to-top" id="toTop" aria-label="Наверх">↑</button>
@@ -1059,18 +1133,18 @@ var BASE="https://pavlov-writer.ru/";
 var NAV_H=70;
 var META={
  "about-page":{q:"page=about",t:"Об авторе — Владимир Павлов, писатель-фантаст из Санкт-Петербурга",d:"Биография Владимира Олеговича Павлова: инженер-радиотехник, выпускник ИТМО, автор цикла «Вселенная Громовых». Образование, карьера, книги, фото.",nav:"about"},
- "reviews-page":{q:"page=reviews",t:"Отзывы читателей о книгах Владимира Павлова",d:"Отзывы читателей о романах «Неравновесная устойчивость», «21 день до апокалипсиса» и «Вовкиных рассказах»: рейтинг 5,0, сотни оценок на ЛитРес.",nav:"reviews"},
+ "reviews-page":{q:"page=reviews",t:"Отзывы читателей о книгах Владимира Павлова — 19 отзывов",d:"Отзывы о романах «Неравновесная устойчивость», «21 день до апокалипсиса» и о сборнике «Вовкины рассказы»: рейтинг 5,0, сотни оценок на ЛитРес. Полные тексты с датами и лайками.",nav:"reviews"},
  "review-page":{q:"page=review",t:"Неравновесная устойчивость: исследование человечности на грани реальностей — рецензия Анны Процко",d:"Рецензия редактора издательства «Кубик», кандидата филологических наук Анны Процко на роман Владимира Павлова «Неравновесная устойчивость». Полный текст.",nav:"reviews"},
  "book-21-den":{q:"book=21-den",t:"21 день до апокалипсиса, или Время сломанных часов — Владимир Павлов",d:"Дебютная книга Владимира Павлова: астероидная угроза, 21 день, одна семья. Аннотация, цитата, отзывы, ЛитРес и бумага на Ozon.",nav:"books"},
  "book-neravnovesnaya":{q:"book=neravnovesnaya",t:"Неравновесная устойчивость — Владимир Павлов",d:"Роман о фотоаппарате, открывающем реальности: квантовая запутанность, энтропия и семья. Рецензия редактора, отзывы, ЛитРес и Ozon.",nav:"books"},
- "book-vovkiny":{q:"book=vovkiny",t:"Вовкины рассказы — Владимир Павлов",d:"Добрые поучительные истории для детей 6+: 85 страниц, 42 иллюстрации, текст и аудио. Рейтинг 5,0 и 147 отзывов на ЛитРес.",nav:"books"},
+ "book-vovkiny":{q:"book=vovkiny",t:"Вовкины рассказы — Владимир Павлов",d:"Добрые поучительные истории для детей 6+: 85 страниц, 42 иллюстрации, текст и аудио. Отзывы родителей и детского критика, цитаты, рейтинг 5,0.",nav:"books"},
  "book-prozrachnye":{q:"book=prozrachnye",t:"Прозрачные — новый роман Владимира Павлова",d:"Роман пишется сейчас: 11 глав на ЛитРес, новая глава каждые 4 дня, 74 отклика читателей на странице книги.",nav:"books"}
 };
 var HOME={t:"Владимир Павлов — писатель-фантаст | Официальный сайт",d:"Официальный сайт писателя Владимира Павлова: «21 день до апокалипсиса», «Неравновесная устойчивость», «Вовкины рассказы», роман «Прозрачные». Отзывы читателей, рецензия, биография."};
 var SECTIONS=["new","books","reviews","about","news","contact"];
 function $(s){return document.querySelector(s);}
 function all(s){return Array.prototype.slice.call(document.querySelectorAll(s));}
-var home=$("#home"),pages=all(".pageview"),header=$(".site-header"),burger=$("#burger"),navLinks=$("#navLinks"),toTop=$("#toTop"),toast=$("#toast"),readbar=$("#readbar"),toastTimer;
+var pages=all(".pageview"),header=$(".site-header"),burger=$("#burger"),navLinks=$("#navLinks"),toTop=$("#toTop"),toast=$("#toast"),readbar=$("#readbar"),toastTimer;
 var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 var mobile=matchMedia("(max-width: 768px)").matches;
 var currentView=null;
@@ -1084,25 +1158,20 @@ function setMeta(id){
   $("#ogTitle").setAttribute("content",t);
   $("#ogDesc").setAttribute("content",d.slice(0,160));
 }
-function markNav(key){
-  all("[data-nav]").forEach(function(a){a.classList.toggle("active",a.getAttribute("data-nav")===key);});
-}
+function markNav(key){all("[data-nav]").forEach(function(a){a.classList.toggle("active",a.getAttribute("data-nav")===key);});}
 function showHome(){
   currentView=null;
   all(".homeview").forEach(function(s){s.classList.remove("off");});
   pages.forEach(function(p){p.classList.remove("on");});
-  setMeta(null);
-  readbar.style.width="0";
+  setMeta(null);readbar.style.width="0";
 }
 function showPage(id){
   currentView=id;
   all(".homeview").forEach(function(s){s.classList.add("off");});
   pages.forEach(function(p){p.classList.toggle("on",p.id===id);});
-  setMeta(id);
-  markNav(META[id].nav);
-  readbar.style.width="0";
+  setMeta(id);markNav(META[id].nav);readbar.style.width="0";
 }
-function scrollToSection(id,flash){
+function scrollToSection(id){
   var el=document.getElementById(id);
   if(!el){window.scrollTo(0,0);return;}
   void document.body.offsetHeight;
@@ -1110,7 +1179,7 @@ function scrollToSection(id,flash){
     requestAnimationFrame(function(){
       var y=el.getBoundingClientRect().top+window.pageYOffset-(NAV_H+14);
       window.scrollTo(0,Math.max(0,Math.round(y)));
-      if(flash&&!reduce){el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash");setTimeout(function(){el.classList.remove("flash");},1600);}
+      if(!reduce){el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash");setTimeout(function(){el.classList.remove("flash");},1600);}
       markNav(id);
     });
   });
@@ -1118,16 +1187,14 @@ function scrollToSection(id,flash){
 function goHome(section,push){
   showHome();
   if(push!==false){try{history.pushState({v:null,s:section||null},"",section?BASE+"#"+section:BASE);}catch(e){}}
-  if(section)scrollToSection(section,true);
-  else{window.scrollTo(0,0);markNav("");}
+  if(section)scrollToSection(section);else{window.scrollTo(0,0);markNav("");}
   observeReveals();
 }
 function goPage(id,push){
   if(!document.getElementById(id)||!META[id])return goHome(null,push);
   showPage(id);
   if(push!==false){try{history.pushState({v:id},"",BASE+"?"+META[id].q);}catch(e){}}
-  window.scrollTo(0,0);
-  observeReveals();
+  window.scrollTo(0,0);observeReveals();
 }
 var io;
 function observeReveals(){
@@ -1137,7 +1204,6 @@ function observeReveals(){
   all(".reveal:not(.visible)").forEach(function(e){io.observe(e);});
 }
 function showToast(msg){toast.textContent=msg;toast.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(function(){toast.classList.remove("show");},2200);}
-
 var revFilter="all",revLimit=8,revQuery="",revSort="new";
 function paintReviews(){
   var grid=$("#revGrid");if(!grid)return;
@@ -1150,20 +1216,22 @@ function paintReviews(){
   matched.sort(function(a,b){
     var ao=+a.getAttribute("data-order"),bo=+b.getAttribute("data-order");
     var al=+a.getAttribute("data-len"),bl=+b.getAttribute("data-len");
+    var ak=+a.getAttribute("data-likes"),bk=+b.getAttribute("data-likes");
+    if(revSort==="likes")return (bk-ak)||(bo-ao);
     if(revSort==="long")return bl-al;
     if(revSort==="short")return al-bl;
     return bo-ao;
   });
-  cards.forEach(function(c){c.classList.add("hide");grid.appendChild(c);});
+  cards.forEach(function(c){c.classList.add("hide");});
   var shown=0;
   matched.forEach(function(c,i){grid.appendChild(c);if(i<revLimit){c.classList.remove("hide");shown++;}});
   $("#revCount").textContent="Показано "+shown+" из "+matched.length;
   $("#revEmpty").classList.toggle("hidden",matched.length>0);
   $("#revMore").style.display=matched.length>shown?"":"none";
 }
+function closeMenu(){navLinks.classList.remove("open");burger.setAttribute("aria-expanded","false");}
 document.addEventListener("click",function(e){
-  var t=e.target;
-  if(!t||!t.closest)return;
+  var t=e.target;if(!t||!t.closest)return;
   var pg=t.closest("[data-page]");
   if(pg){e.preventDefault();closeMenu();goPage(pg.getAttribute("data-page"));return;}
   var sec=t.closest("[data-section]");
@@ -1181,7 +1249,6 @@ document.addEventListener("click",function(e){
     else showToast(link);
   }
 });
-function closeMenu(){navLinks.classList.remove("open");burger.setAttribute("aria-expanded","false");}
 burger.addEventListener("click",function(){var open=navLinks.classList.toggle("open");burger.setAttribute("aria-expanded",open?"true":"false");});
 toTop.addEventListener("click",function(){window.scrollTo({top:0,behavior:reduce?"auto":"smooth"});});
 var search=$("#revSearch"),sortSel=$("#revSort");
