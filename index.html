@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Владимир Павлов — писатель-фантаст | Официальный сайт</title>
 <meta name="description" id="metaDesc" content="Официальный сайт писателя Владимира Павлова: «21 день до апокалипсиса», «Неравновесная устойчивость», «Вовкины рассказы», роман «Прозрачные». Читать на ЛитРес, купить бумагу на Ozon.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#060a14">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
@@ -59,6 +62,8 @@ a{color:var(--gold2);text-decoration:none}
 ::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,var(--gold2),var(--gold))}
 *{scrollbar-width:thin;scrollbar-color:var(--gold) var(--bg2)}
 .container{max-width:1160px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--gold);color:#1a1206;padding:10px 18px;border-radius:0 0 10px 0;font-weight:700;z-index:100}
+.skip:focus{left:0}
 .site-header{position:fixed;inset:0 0 auto 0;z-index:60;height:var(--nav-h);transition:.3s;border-bottom:1px solid transparent}
 .site-header.scrolled{background:rgba(6,10,20,.86);backdrop-filter:blur(14px);border-bottom-color:var(--line2)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:var(--nav-h);gap:16px}
@@ -88,7 +93,7 @@ a{color:var(--gold2);text-decoration:none}
 @keyframes twinkle{0%,100%{opacity:.35}50%{opacity:.95}}
 .hero-content{position:relative;z-index:2;padding:140px 0 96px;max-width:780px}
 .eyebrow{font-size:.78rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:18px;text-shadow:0 1px 3px rgba(0,0,0,.7)}
-.hero h1,.bp-title{font-family:var(--serif);font-weight:800;color:#fbf8f1;text-shadow:0 1px 2px rgba(0,0,0,.9),0 3px 24px rgba(0,0,0,.6)}
+.hero h1,.bp-title{font-family:var(--serif);font-weight:800;color:#fbf8f1;text-shadow:0 0 1px rgba(255,255,255,.9),0 1px 2px rgba(0,0,0,.9),0 3px 24px rgba(0,0,0,.6)}
 .hero h1{font-size:clamp(2.7rem,7vw,4.7rem);line-height:1.07;margin-bottom:16px;letter-spacing:.01em}
 @supports ((-webkit-background-clip:text) or (background-clip:text)){
   .hero h1,.bp-title{
@@ -97,7 +102,7 @@ a{color:var(--gold2);text-decoration:none}
     -webkit-background-clip:text;background-clip:text;
     -webkit-text-fill-color:transparent;color:transparent;
     text-shadow:none;
-    filter:drop-shadow(0 2px 8px rgba(0,0,0,.88)) drop-shadow(0 0 26px rgba(232,176,75,.22));
+    filter:drop-shadow(0 0 1px rgba(255,255,255,.95)) drop-shadow(0 0 2px rgba(255,255,255,.5)) drop-shadow(0 2px 8px rgba(0,0,0,.88)) drop-shadow(0 0 26px rgba(232,176,75,.22));
     animation:shimmer 14s linear infinite}
 }
 @keyframes shimmer{0%{background-position:0% 50%}100%{background-position:220% 50%}}
@@ -225,6 +230,7 @@ a{color:var(--gold2);text-decoration:none}
 @media (max-width:768px){
   body::before{animation:none}
   .hero-bg{will-change:auto}
+  .hero h1,.bp-title{animation:none;filter:drop-shadow(0 0 1px rgba(255,255,255,.95)) drop-shadow(0 2px 8px rgba(0,0,0,.9))}
 }
 @media (max-width:640px){
   .books-grid{grid-template-columns:1fr}
@@ -240,6 +246,7 @@ a{color:var(--gold2);text-decoration:none}
 </style>
 </head>
 <body>
+<a class="skip" href="#books">Перейти к книгам</a>
 
 <header class="site-header" id="top">
   <div class="container nav">
@@ -251,7 +258,7 @@ a{color:var(--gold2);text-decoration:none}
       <li><a href="/#news">Новости</a></li>
       <li><a href="/#contact">Контакты</a></li>
     </ul>
-    <a class="btn btn-gold btn-sm nav-cta" href="https://www.litres.ru/author/vladimir-pavlov-33933053/" target="_blank" rel="noopener">ЛитРес</a>
+    <a class="btn btn-gold btn-sm nav-cta" href="https://www.litres.ru/author/vladimir-pavlov-33933053/" target="_blank" rel="noopener noreferrer">ЛитРес</a>
     <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -266,7 +273,7 @@ a{color:var(--gold2);text-decoration:none}
     <p class="tagline">«Когда мир теряет равновесие, остаётся человек».</p>
     <p class="hero-lead">Автор романов «21 день до апокалипсиса» и «Неравновесная устойчивость» — историй о семье, выборе и мире, который трещит по швам. Инженер-радиотехник в прошлом. Писатель — по призванию.</p>
     <div class="hero-cta">
-      <a class="btn btn-gold" href="https://www.litres.ru/author/vladimir-pavlov-33933053/" target="_blank" rel="noopener">Читать на ЛитРес</a>
+      <a class="btn btn-gold" href="https://www.litres.ru/author/vladimir-pavlov-33933053/" target="_blank" rel="noopener noreferrer">Читать на ЛитРес</a>
       <a class="btn btn-ghost" href="/#new">Новинка: «Прозрачные» →</a>
     </div>
     <div class="hero-stats">
@@ -301,8 +308,8 @@ a{color:var(--gold2);text-decoration:none}
           <span class="chip chip-gold">★ 5,0 · 193 оценки</span><span class="chip chip-gold">74 отзыва</span><span class="chip chip-ice">230 читателей следят</span>
         </div>
         <div class="new-actions">
-          <a class="btn btn-ice" href="https://www.litres.ru/book/vladimir-pavlov-33933053/prozrachnye-74709523/" target="_blank" rel="noopener">Читать «Прозрачные» на ЛитРес</a>
-          <a class="btn btn-ghost" href="https://vk.com/pav_love31" target="_blank" rel="noopener">Следить за главами в ВК</a>
+          <a class="btn btn-ice" href="https://www.litres.ru/book/vladimir-pavlov-33933053/prozrachnye-74709523/" target="_blank" rel="noopener noreferrer">Читать «Прозрачные» на ЛитРес</a>
+          <a class="btn btn-ghost" href="https://vk.com/pav_love31" target="_blank" rel="noopener noreferrer">Следить за главами в ВК</a>
         </div>
       </div>
     </div>
@@ -325,8 +332,8 @@ a{color:var(--gold2);text-decoration:none}
           <p class="book-annotation">Петербургский инженер Владимир Громов обнаруживает: расчёты учёных — роковая ошибка, и астероидная угроза из далёкого будущего обрушивается на настоящее. За 21 день ему предстоит пройти через равнодушие властей, панику и собственные страхи.</p>
           <p class="book-rating">★ 5,0 · 164 оценки · 45 отзывов</p>
           <div class="book-actions">
-            <a class="btn btn-gold" href="https://www.litres.ru/book/vladimir-pavlov-33933053/21-den-do-apokalipsisa-ili-vremya-slomannyh-chasov-72763162/" target="_blank" rel="noopener">Читать на ЛитРес · 149 ₽</a>
-            <a class="btn btn-ghost" href="https://ozon.ru/t/CREGcoZ" target="_blank" rel="noopener">Заказать бумажную книгу</a>
+            <a class="btn btn-gold" href="https://www.litres.ru/book/vladimir-pavlov-33933053/21-den-do-apokalipsisa-ili-vremya-slomannyh-chasov-72763162/" target="_blank" rel="noopener noreferrer">Читать на ЛитРес · 149 ₽</a>
+            <a class="btn btn-ghost" href="https://ozon.ru/t/CREGcoZ" target="_blank" rel="noopener noreferrer">Заказать бумажную книгу</a>
           </div>
         </div>
       </article>
@@ -340,8 +347,8 @@ a{color:var(--gold2);text-decoration:none}
           <p class="book-annotation">Фотоаппарат, который не снимает, а открывает реальности. Один щелчок — и друг исчезает, а на его месте появляется его измождённая копия из мёртвого мира. Интеллектуальная фантастика о квантовой запутанности, энтропии и семье.</p>
           <p class="book-rating">★ 5,0 · 575 оценок · 93 отзыва</p>
           <div class="book-actions">
-            <a class="btn btn-gold" href="https://www.litres.ru/book/vladimir-pavlov-33933053/neravnovesnaia-ustoichivost-75266478/" target="_blank" rel="noopener">Читать на ЛитРес · 239 ₽</a>
-            <a class="btn btn-ghost" href="https://ozon.ru/t/WApJ22I" target="_blank" rel="noopener">Заказать бумажную книгу</a>
+            <a class="btn btn-gold" href="https://www.litres.ru/book/vladimir-pavlov-33933053/neravnovesnaia-ustoichivost-75266478/" target="_blank" rel="noopener noreferrer">Читать на ЛитРес · 239 ₽</a>
+            <a class="btn btn-ghost" href="https://ozon.ru/t/WApJ22I" target="_blank" rel="noopener noreferrer">Заказать бумажную книгу</a>
           </div>
         </div>
       </article>
@@ -355,8 +362,8 @@ a{color:var(--gold2);text-decoration:none}
           <p class="book-annotation">Добрые поучительные истории о мальчике Вовке: первый стыд, неловкая ложь, страх расставания и радость примирения. Мама, которая объясняет не крича, папа, который верит даже после обмана, и бабушка, чья мудрость мягче любых нравоучений.</p>
           <p class="book-rating">★ 5,0 · 495 оценок · 147 отзывов</p>
           <div class="book-actions">
-            <a class="btn btn-gold" href="https://www.litres.ru/book/vladimir-pavlov-33933053/vovkiny-rasskazy-74050561/" target="_blank" rel="noopener">Читать на ЛитРес · 199 ₽</a>
-            <a class="btn btn-ghost" href="https://vk.com/im?sel=770967" target="_blank" rel="noopener">Заказать бумажную книгу</a>
+            <a class="btn btn-gold" href="https://www.litres.ru/book/vladimir-pavlov-33933053/vovkiny-rasskazy-74050561/" target="_blank" rel="noopener noreferrer">Читать на ЛитРес · 199 ₽</a>
+            <a class="btn btn-ghost" href="https://vk.com/im?sel=770967" target="_blank" rel="noopener noreferrer">Заказать бумажную книгу</a>
           </div>
         </div>
       </article>
@@ -367,7 +374,7 @@ a{color:var(--gold2);text-decoration:none}
         <h3>Хотите бумажную книгу?</h3>
         <p>Бумажные издания романов «21 день до апокалипсиса» и «Неравновесная устойчивость» продаются на Ozon — кнопки «Заказать бумажную книгу» на карточках. «Вовкины рассказы» и экземпляры с автографом — напишите автору в ВК.</p>
       </div>
-      <a class="btn btn-gold" href="https://vk.com/im?sel=770967" target="_blank" rel="noopener">Написать автору в ВК</a>
+      <a class="btn btn-gold" href="https://vk.com/im?sel=770967" target="_blank" rel="noopener noreferrer">Написать автору в ВК</a>
     </div>
   </div>
 </section>
@@ -417,12 +424,12 @@ a{color:var(--gold2);text-decoration:none}
       </div>
       <div class="press-col reveal">
         <h3>Пресса и страницы автора</h3>
-        <a class="press-card" href="https://spbcult.ru/articles/reportazhi-i-retsenzii/2-yanvarya-den-nauchnoy-fantastiki/" target="_blank" rel="noopener"><i>↗</i><b>«21 день до апокалипсиса» — рецензия портала «Культура Петербурга»</b><span>Кирилл Казачинский, лауреат Беляевской премии, включил роман в обзор ко Дню научной фантастики</span></a>
-        <a class="press-card" href="https://www.start-partnership.com/neravnovesnaya-ustojjchivost-pisatelya-vladimira-pavlova-u5h3/" target="_blank" rel="noopener"><i>↗</i><b>«Неравновесная устойчивость» писателя Владимира Павлова</b><span>Новостной портал Start Partnership (Казахстан / СНГ), июль 2026 — статья о романе</span></a>
-        <a class="press-card" href="https://www.livelib.ru/author/3955333-vladimir-pavlov" target="_blank" rel="noopener"><i>↗</i><b>Профиль автора на LiveLib</b><span>Библиография, отзывы и цитаты читателей</span></a>
-        <a class="press-card" href="https://www.litres.ru/author/vladimir-pavlov-33933053/" target="_blank" rel="noopener"><i>↗</i><b>Все книги на ЛитРес</b><span>Официальный профиль автора · 9,8К подписчиков</span></a>
-        <a class="press-card" href="https://vk.com/wall770967_841" target="_blank" rel="noopener"><i>↗</i><b>Анонсы книг ВКонтакте — 1</b><span>Пост о книгах на стене автора</span></a>
-        <a class="press-card" href="https://vk.com/wall770967_840" target="_blank" rel="noopener"><i>↗</i><b>Анонсы книг ВКонтакте — 2</b><span>Пост о книгах на стене автора</span></a>
+        <a class="press-card" href="https://spbcult.ru/articles/reportazhi-i-retsenzii/2-yanvarya-den-nauchnoy-fantastiki/" target="_blank" rel="noopener noreferrer"><i>↗</i><b>«21 день до апокалипсиса» — рецензия портала «Культура Петербурга»</b><span>Кирилл Казачинский, лауреат Беляевской премии, включил роман в обзор ко Дню научной фантастики</span></a>
+        <a class="press-card" href="https://www.start-partnership.com/neravnovesnaya-ustojjchivost-pisatelya-vladimira-pavlova-u5h3/" target="_blank" rel="noopener noreferrer"><i>↗</i><b>«Неравновесная устойчивость» писателя Владимира Павлова</b><span>Новостной портал Start Partnership (Казахстан / СНГ), июль 2026 — статья о романе</span></a>
+        <a class="press-card" href="https://www.livelib.ru/author/3955333-vladimir-pavlov" target="_blank" rel="noopener noreferrer"><i>↗</i><b>Профиль автора на LiveLib</b><span>Библиография, отзывы и цитаты читателей</span></a>
+        <a class="press-card" href="https://www.litres.ru/author/vladimir-pavlov-33933053/" target="_blank" rel="noopener noreferrer"><i>↗</i><b>Все книги на ЛитРес</b><span>Официальный профиль автора · 9,8К подписчиков</span></a>
+        <a class="press-card" href="https://vk.com/wall770967_841" target="_blank" rel="noopener noreferrer"><i>↗</i><b>Анонсы книг ВКонтакте — 1</b><span>Пост о книгах на стене автора</span></a>
+        <a class="press-card" href="https://vk.com/wall770967_840" target="_blank" rel="noopener noreferrer"><i>↗</i><b>Анонсы книг ВКонтакте — 2</b><span>Пост о книгах на стене автора</span></a>
       </div>
     </div>
   </div>
@@ -434,9 +441,9 @@ a{color:var(--gold2);text-decoration:none}
     <h2>Связаться с автором</h2>
     <p class="section-sub">Отзывы, вопросы, интервью, сотрудничество и заказ бумажных книг — пишите в ВКонтакте или оставляйте отзывы на ЛитРес. Автор читает всё.</p>
     <div class="contact-buttons">
-      <a class="btn btn-gold" href="https://vk.com/pav_love31" target="_blank" rel="noopener">ВКонтакте · pav_love31</a>
-      <a class="btn btn-ghost" href="https://vk.com/im?sel=770967" target="_blank" rel="noopener">Написать в личные сообщения</a>
-      <a class="btn btn-ghost" href="https://www.litres.ru/author/vladimir-pavlov-33933053/" target="_blank" rel="noopener">Профиль на ЛитРес</a>
+      <a class="btn btn-gold" href="https://vk.com/pav_love31" target="_blank" rel="noopener noreferrer">ВКонтакте · pav_love31</a>
+      <a class="btn btn-ghost" href="https://vk.com/im?sel=770967" target="_blank" rel="noopener noreferrer">Написать в личные сообщения</a>
+      <a class="btn btn-ghost" href="https://www.litres.ru/author/vladimir-pavlov-33933053/" target="_blank" rel="noopener noreferrer">Профиль на ЛитРес</a>
     </div>
   </div>
 </section>
@@ -449,8 +456,8 @@ a{color:var(--gold2);text-decoration:none}
     <p>© 2025–<span id="year">2026</span> Владимир Павлов. Все права защищены. · Санкт-Петербург</p>
     <div class="footer-links">
       <a href="/#books">Книги</a><a href="/#about">Об авторе</a>
-      <a href="https://vk.com/pav_love31" target="_blank" rel="noopener">ВК</a>
-      <a href="https://www.litres.ru/author/vladimir-pavlov-33933053/" target="_blank" rel="noopener">ЛитРес</a>
+      <a href="https://vk.com/pav_love31" target="_blank" rel="noopener noreferrer">ВК</a>
+      <a href="https://www.litres.ru/author/vladimir-pavlov-33933053/" target="_blank" rel="noopener noreferrer">ЛитРес</a>
     </div>
   </div>
 </footer>
@@ -478,8 +485,8 @@ function bookPageHTML(key){
    +'<p class="bp-meta">'+esc(b.meta)+'</p><p class="bp-rating">★ '+b.rating+' · '+b.ratings+' · '+b.reviews+' на ЛитРес</p>'
    +'<div class="bp-ann">'+b.ann.map(function(p){return '<p>'+esc(p)+'</p>';}).join("")+'</div>'
    +'<blockquote class="bp-quote">«'+esc(b.quote)+'»<cite>— из книги</cite></blockquote>'
-   +'<div class="bp-actions"><a class="btn btn-gold" href="'+b.litres+'" target="_blank" rel="noopener">'+(b.inProgress?'Читать главы на ЛитРес':'Читать на ЛитРес · '+b.price)+'</a>'
-   +'<a class="btn btn-ghost" href="'+b.paper+'" target="_blank" rel="noopener">'+b.paperLabel+'</a><a class="btn btn-ghost" href="/">← Все книги</a></div>'
+   +'<div class="bp-actions"><a class="btn btn-gold" href="'+b.litres+'" target="_blank" rel="noopener noreferrer">'+(b.inProgress?'Читать главы на ЛитРес':'Читать на ЛитРес · '+b.price)+'</a>'
+   +'<a class="btn btn-ghost" href="'+b.paper+'" target="_blank" rel="noopener noreferrer">'+b.paperLabel+'</a><a class="btn btn-ghost" href="/">← Все книги</a></div>'
    +'<div class="bp-reviews"><h3>Что говорят читатели</h3>'+revs+'</div>'
    +'<div class="bp-other"><h3>Другие книги автора</h3><div class="other-grid">'+others+'</div></div>'
    +'</div></div></div>';
