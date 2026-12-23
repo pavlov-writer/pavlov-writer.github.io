@@ -496,7 +496,7 @@ html:not(.js) .more-wrap{display:none}
   <div class="container">
     <p class="kicker">Голоса читателей</p>
     <h2>Отзывы и рецензия</h2>
-    <p class="section-sub">Настоящие отзывы читателей ЛитРес — без отбора и прикрас. И подробная рецензия редактора издательства «Кубик», кандидата филологических наук Анны Процко.</p>
+    <p class="section-sub">Настоящие отзывы читателей ЛитРес — без отбора и прикрас, вперемешку по книгам и датам. И подробная рецензия редактора издательства «Кубик», кандидата филологических наук Анны Процко.</p>
     <a class="pro-card" href="#review-page" data-page="review-page">
       <img src="images/cover-neravnovesnaya.jpg" alt="Рецензия на роман «Неравновесная устойчивость»" loading="lazy" decoding="async">
       <div>
@@ -518,9 +518,9 @@ html:not(.js) .more-wrap{display:none}
         <div class="rfoot"><b>Белка</b><span>16 июня 2026 · <span class="likes">62 лайка</span></span></div>
       </article>
       <article class="rcard">
-        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«Квантовая запутанность — это наша жизнь. Наша суровая действительность, которая делает каждый выбор лишь узлом в большой цепочке и при этом ценой, платить которую придётся всю жизнь».</p>
-        <div class="rfoot"><b>ProstoZed</b><span>23 декабря 2026</span></div>
+        <div class="top"><span class="rbook">21 день до апокалипсиса</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Интересные фантастические рассказы от нового автора. Павлов пишет очень образно, интересно. Читается очень легко. Захватывает с главы третьей. Все три рассказа понравились. Видел, что вышли ещё книги у этого автора, обязательно прочту».</p>
+        <div class="rfoot"><b>читатель ЛитРес</b><span>22 июня 2026</span></div>
       </article>
     </div>
     <div class="rev-cta">
@@ -701,7 +701,7 @@ html:not(.js) .more-wrap{display:none}
       <div>
         <p class="kicker">Голоса читателей</p>
         <h1 class="rv-title">Отзывы читателей</h1>
-        <p class="rev-lead">Тридцать один отзыв о трёх изданных книгах — полностью, без правок и без отбора «поудобнее». Роман «Прозрачные» ещё пишется, поэтому его отклики живут на странице книги, а не в общей ленте.</p>
+        <p class="rev-lead">Тридцать один отзыв о трёх изданных книгах — полностью, без правок и без отбора «поудобнее». По умолчанию лента идёт вразнобой: книги и даты чередуются. Роман «Прозрачные» ещё пишется, поэтому его отклики живут на странице книги.</p>
       </div>
       <a class="btn btn-ghost" href="#review-page" data-page="review-page">Рецензия редактора →</a>
     </div>
@@ -717,6 +717,7 @@ html:not(.js) .more-wrap{display:none}
     <div class="toolbar">
       <label class="search"><input type="search" id="revSearch" placeholder="Поиск по отзывам: мост, финал, слог, дети…" aria-label="Поиск по отзывам"><span class="ico">⌕</span></label>
       <select class="sortsel" id="revSort" aria-label="Сортировка отзывов">
+        <option value="mix" selected>Вразнобой: книги и даты</option>
         <option value="new">Сначала новые</option>
         <option value="likes">Сначала популярные</option>
         <option value="long">Сначала подробные</option>
@@ -732,193 +733,193 @@ html:not(.js) .more-wrap{display:none}
     </div>
     <div class="rev-grid" id="revGrid">
 
-      <article class="rcard" data-book="neravnovesnaya" data-order="34" data-len="230" data-likes="1">
+      <article class="rcard" data-book="neravnovesnaya" data-mix="1" data-order="34" data-len="230" data-likes="1">
         <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
         <p class="rtext">«Читал с огромным удовольствием. Что ни глава, то новый поворот, что ни сцена, то обязательно судьбоносная — кому жить, кому умирать, кому страдать. Но не это не классика, когда страдают все. Как читатель, я получил море удовольствия».</p>
         <div class="rfoot"><b>Павел Митрохин</b><span>23 декабря 2026 · ЛитРес · <span class="likes">1 лайк</span></span></div>
       </article>
 
-      <article class="rcard" data-book="neravnovesnaya" data-order="33" data-len="260" data-likes="1">
-        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«Рекомендация моя может мало чего значит, но после прочтения я посоветовал книгу паре друзей — и им тоже понравилось. Книга — умная, сложная, качественная, продуманная (это не то же самое, что и умная). Сюжет захватывающий, я до самого конца так и не принял, что же там такого будет особенного в конце, не предугадал…»</p>
-        <div class="rfoot"><b>Андрей Тараканов</b><span>23 декабря 2026 · ЛитРес · <span class="likes">1 лайк</span></span></div>
+      <article class="rcard top" data-book="vovkiny" data-mix="2" data-order="12" data-len="430" data-likes="62">
+        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="topbadge">Топ-отзыв · 62</span></div>
+        <p class="rtext">«Удивительно тёплые рассказы про детство без гаджетов, но с настоящими приключениями. Отдельное удовольствие — иллюстрации. Они словно оживляют воспоминания о лете у бабушки. После каждой истории хочется обнять своих детей и рассказать им что-то из собственного детства. Очень рекомендую для детей и их родителей, которые ещё помнят вкус земляники с молоком и запах поездов дальнего следования».</p>
+        <div class="rfoot"><b>Белка</b><span>16 июня 2026 · ЛитРес · <span class="likes">62 лайка</span></span></div>
       </article>
 
-      <article class="rcard" data-book="neravnovesnaya" data-order="32" data-len="200" data-likes="1">
-        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«Читать? Читайте! Я уверен, понравится тот размах, с которым Владимир подошёл к своим героям и мирам. Это же целая вселенная. Писать можно и другим — фанфики и прочее. Возможностей море».</p>
-        <div class="rfoot"><b>Вадим Королев</b><span>23 декабря 2026 · ЛитРес · <span class="likes">1 лайк</span></span></div>
-      </article>
-
-      <article class="rcard" data-book="neravnovesnaya" data-order="31" data-len="200" data-likes="1">
-        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«Исключительно! Если бы книга была в бумаге — купил бы. Продумать такое многомирье, которое, как клетки тела человека — живут и умирают, но в каждом есть копия, которая может отличаться лишь чуточку».</p>
-        <div class="rfoot"><b>Аркадий Коекин</b><span>23 декабря 2026 · ЛитРес · <span class="likes">1 лайк</span></span></div>
-      </article>
-
-      <article class="rcard" data-book="neravnovesnaya" data-order="30" data-len="200" data-likes="1">
-        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«Квантовая запутанность — это наша жизнь. Наша суровая действительность, которая делает каждый выбор лишь узлом в большой цепочке и при этом ценой, платить которую придётся всю жизнь».</p>
-        <div class="rfoot"><b>ProstoZed</b><span>23 декабря 2026 · ЛитРес · <span class="likes">1 лайк</span></span></div>
-      </article>
-
-      <article class="rcard" data-book="neravnovesnaya" data-order="29" data-len="210" data-likes="1">
-        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«Прочитал. Сел, подумал. Лично меня разобрали сомнения в том, а фантастика ли все это? Или книга сложнее, чем выглядит? Если так — автор очень большой молодец, что сделал нечто подобное!»</p>
-        <div class="rfoot"><b>Бэдный щит</b><span>23 декабря 2026 · ЛитРес · <span class="likes">1 лайк</span></span></div>
-      </article>
-
-      <article class="rcard" data-book="neravnovesnaya" data-order="28" data-len="150" data-likes="1">
-        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«…Очень понравилась арка главного героя с его мучительными выборами. Героизм через мучения — только так и никак иначе быть не может».</p>
-        <div class="rfoot"><b>Девяткин</b><span>23 декабря 2026 · ЛитРес · <span class="likes">1 лайк</span></span></div>
-      </article>
-
-      <article class="rcard" data-book="neravnovesnaya" data-order="39" data-len="140" data-likes="1">
-        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«Стоит ли читать авторов, которые не пиарятся на каждом углу? Стоит. Они пишут истинные шедевры, потому что пишут от души».</p>
-        <div class="rfoot"><b>Елена Жиркова</b><span>23 декабря 2026 · ЛитРес · <span class="likes">1 лайк</span></span></div>
-      </article>
-
-      <article class="rcard" data-book="neravnovesnaya" data-order="38" data-len="190" data-likes="1">
-        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«Начала читать с сомнением, но очень быстро оживилась — сюжет пошёл в гору, потом вниз, горки стали американскими и эмоции перехлестнули через край. Это было просто великолепно!»</p>
-        <div class="rfoot"><b>Степаньола</b><span>23 декабря 2026 · ЛитРес · <span class="likes">1 лайк</span></span></div>
-      </article>
-
-      <article class="rcard" data-book="neravnovesnaya" data-order="37" data-len="160" data-likes="1">
-        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«Устойчивость при открытии моста между мирами едва ли может быть долгой — рано или поздно все перемешается. В любом случае, книга — очень интересная!»</p>
-        <div class="rfoot"><b>Анна Воробьева</b><span>23 декабря 2026 · ЛитРес · <span class="likes">1 лайк</span></span></div>
-      </article>
-
-      <article class="rcard" data-book="neravnovesnaya" data-order="36" data-len="170" data-likes="1">
-        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«Очень стоящая книга. Для настоящих ценителей жанра, которые понимают, что фантастика — это не ракеты и космос, а все, что ныне недоступно человеку».</p>
-        <div class="rfoot"><b>Сашка Маркелов</b><span>23 декабря 2026 · ЛитРес · <span class="likes">1 лайк</span></span></div>
-      </article>
-
-      <article class="rcard" data-book="neravnovesnaya" data-order="35" data-len="180" data-likes="1">
-        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«Ничего сверхсложного, или сверхнового в книге нет, но ее ХОЧЕТСЯ дочитать до конца. Живой текст, хороший слог и герои, которые двигают сюжет, а не живут в нем».</p>
-        <div class="rfoot"><b>Валерий Степанов</b><span>23 декабря 2026 · ЛитРес · <span class="likes">1 лайк</span></span></div>
-      </article>
-
-      <article class="rcard" data-book="neravnovesnaya" data-order="11" data-len="1400" data-likes="0">
+      <article class="rcard" data-book="neravnovesnaya" data-mix="3" data-order="11" data-len="1400" data-likes="0">
         <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
         <p class="rtext clamp">«„Неравновесная устойчивость“ — вторая книга Владимира Павлова, оказавшаяся в моих руках. Первым знакомством с автором был „21 день до апокалипсиса“, и сразу обращает на себя внимание большой шаг в части проработки сюжета и персонажей. Если первая книга воспринималась как сборник новелл, то здесь мы уже имеем дело с полноценным произведением большого формата. Особо хочу отметить стиль повествования — без многословных описаний, но при этом ёмкий, без заезженных оборотов. Чувствуется кропотливая работа с редактором. На первых страницах несколько удивляет показательная „идеальность“ окружающего мира, но, поверьте, это неспроста. Персонажи — проработка характеров на должном уровне, сюжет развивается стремительно. В части научной составляющей автор явно хорошо разбирается в предмете, физическими терминами оперирует грамотно, не наобум. Что касается финала — с самого начала подозревал, что автор придумает что-нибудь эдакое. И не ошибся) В целом книга производит сугубо положительное впечатление, хочется перечитать, а потом потребовать добавки».</p>
         <button class="rmore">Читать полностью ↓</button>
         <div class="rfoot"><b>Megafon_5419</b><span>16 июня 2026 · ЛитРес</span></div>
       </article>
 
-      <article class="rcard" data-book="neravnovesnaya" data-order="27" data-len="800" data-likes="0">
+      <article class="rcard" data-book="vovkiny" data-mix="4" data-order="18" data-len="240" data-likes="27">
+        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Я уж начал было подумывать, что хорошие детские писатели остались в советском прошлом. Эта книга заставила пересмотреть данный взгляд. Красивое оформление, качественные, интересные подрастающим детям рассказы. Полезная книга».</p>
+        <div class="rfoot"><b>sn043328</b><span>19 июня 2026 · ЛитРес · <span class="likes">27 лайков</span></span></div>
+      </article>
+
+      <article class="rcard" data-book="21-den" data-mix="5" data-order="21" data-len="250" data-likes="0">
+        <div class="top"><span class="rbook">21 день до апокалипсиса</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Интересные фантастические рассказы от нового автора. Павлов пишет очень образно, интересно. Читается очень легко. Захватывает с главы третьей. Все три рассказа понравились. Видел, что вышли ещё книги у этого автора, обязательно прочту».</p>
+        <div class="rfoot"><b>читатель ЛитРес</b><span>22 июня 2026 · ЛитРес</span></div>
+      </article>
+
+      <article class="rcard" data-book="neravnovesnaya" data-mix="6" data-order="38" data-len="190" data-likes="1">
+        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Начала читать с сомнением, но очень быстро оживилась — сюжет пошёл в гору, потом вниз, горки стали американскими и эмоции перехлестнули через край. Это было просто великолепно!»</p>
+        <div class="rfoot"><b>Степаньола</b><span>23 декабря 2026 · ЛитРес · <span class="likes">1 лайк</span></span></div>
+      </article>
+
+      <article class="rcard" data-book="vovkiny" data-mix="7" data-order="15" data-len="260" data-likes="20">
+        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Я являюсь детским литературным критиком и давно не встречала такой качественной детской литературы, даже и придраться особо не к чему. Сюжеты все интересные, с юмором. Вовка — это психологически точный портрет ребёнка, все диалоги живые».</p>
+        <div class="rfoot"><b>Лариса Д</b><span>18 июня 2026 · ЛитРес · <span class="likes">20 лайков</span></span></div>
+      </article>
+
+      <article class="rcard" data-book="21-den" data-mix="8" data-order="17" data-len="210" data-likes="0">
+        <div class="top"><span class="rbook">21 день до апокалипсиса</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«У автора классный слог, книга так легко читается, очень интересно, не пресно, главные герои и в целом сам сюжет мне понравились. Точно планирую новые книги автора тоже брать во внимание)»</p>
+        <div class="rfoot"><b>читатель ЛитРес</b><span>19 июня 2026 · ЛитРес</span></div>
+      </article>
+
+      <article class="rcard" data-book="neravnovesnaya" data-mix="9" data-order="33" data-len="260" data-likes="1">
+        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Рекомендация моя может мало чего значит, но после прочтения я посоветовал книгу паре друзей — и им тоже понравилось. Книга — умная, сложная, качественная, продуманная (это не то же самое, что и умная). Сюжет захватывающий, я до самого конца так и не принял, что же там такого будет особенного в конце, не предугадал…»</p>
+        <div class="rfoot"><b>Андрей Тараканов</b><span>23 декабря 2026 · ЛитРес · <span class="likes">1 лайк</span></span></div>
+      </article>
+
+      <article class="rcard" data-book="vovkiny" data-mix="10" data-order="22" data-len="250" data-likes="19">
+        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Интересная детская книга. Автор удивительно тонко уловил детскую психологию, описав знакомые каждому ситуации с любовью и юмором. Истории Вовки это не нравоучения, а тёплые беседы по душам. Рекомендую всем родителям для уютного чтения».</p>
+        <div class="rfoot"><b>Светлана Орлова</b><span>22 июня 2026 · ЛитРес · <span class="likes">19 лайков</span></span></div>
+      </article>
+
+      <article class="rcard" data-book="neravnovesnaya" data-mix="11" data-order="27" data-len="800" data-likes="0">
         <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
         <p class="rtext clamp">«Очень понравился роман Павлова. Это умная интеллектуальная философская фантастика, написанная красивым языком метафор. Герои идеально прописаны, им сопереживаешь, злодеи получились душевные, им сопереживаешь. Есть некоторые нестыковки по сюжету, но он реально сложный и действие происходит в трёх локациях. Идея с профессором в ангаре интересная, получается Кузьминский это всё и заварил — сильно! Отдельно отмечу главу „Синяя коробочка“, это уровень Антон Палыча или Фёдора Михайловича, не меньше. Финал суперский, я честно не ожидал. Больно после такого финала, но теперь хочу продолжения: что там Громов, как Братислав с новой семьёй и в новом мире уживается? В общем книга зацепила, некоторые главы перечитал несколько раз».</p>
         <button class="rmore">Читать полностью ↓</button>
         <div class="rfoot"><b>читатель ЛитРес</b><span>23 июля 2026 · ЛитРес</span></div>
       </article>
 
-      <article class="rcard" data-book="neravnovesnaya" data-order="26" data-len="1100" data-likes="0">
+      <article class="rcard" data-book="vovkiny" data-mix="12" data-order="25" data-len="270" data-likes="18">
+        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Интересные, душевные детские рассказы, написанные хорошим правильным русским языком. Читать очень легко, детям нравится. Рассказ про часы просто находка. То как дядя Валера учит пользоваться механическими часами — это очень грамотный педагогический приём».</p>
+        <div class="rfoot"><b>Евгений Рябинин</b><span>3 июля 2026 · ЛитРес · <span class="likes">18 лайков</span></span></div>
+      </article>
+
+      <article class="rcard" data-book="21-den" data-mix="13" data-order="20" data-len="200" data-likes="0">
+        <div class="top"><span class="rbook">21 день до апокалипсиса</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Слышала о ней на тематическом форуме и решила ознакомиться. Понравился приятный слог автора, и оперативно погрузилась в происходящее. Живые герои доставили кучу эмоций, получила кайф».</p>
+        <div class="rfoot"><b>читатель ЛитРес</b><span>20 июня 2026 · ЛитРес</span></div>
+      </article>
+
+      <article class="rcard" data-book="neravnovesnaya" data-mix="14" data-order="37" data-len="160" data-likes="1">
+        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Устойчивость при открытии моста между мирами едва ли может быть долгой — рано или поздно все перемешается. В любом случае, книга — очень интересная!»</p>
+        <div class="rfoot"><b>Анна Воробьева</b><span>23 декабря 2026 · ЛитРес · <span class="likes">1 лайк</span></span></div>
+      </article>
+
+      <article class="rcard" data-book="vovkiny" data-mix="15" data-order="13" data-len="290" data-likes="5">
+        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Наконец-то появился добротный детский писатель. Автор который интересно и просто, доступно пишет и который знает детскую психологию. Очень достоверно прописаны дети, и их диалоги, особенно Вовка, его взросление. Обязательно к прочтению в детских учреждениях и каждому родителю».</p>
+        <div class="rfoot"><b>Ксения Иванова</b><span>17 июня 2026 · ЛитРес · <span class="likes">5 лайков</span></span></div>
+      </article>
+
+      <article class="rcard" data-book="neravnovesnaya" data-mix="16" data-order="26" data-len="1100" data-likes="0">
         <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
         <p class="rtext clamp">«Это вторая книга Владимира Павлова, которую я прочитал буквально на одном дыхании. Сюжет книги прямо-таки засосал моё воображение, которое погрузило меня в параллельные варианты того мира, в котором изначально находились герои. Вместе с героями я побывал в одном из параллельных миров, где золото ничего не стоит и из него делают сковородки и различную кухонную посуду. Кстати, на сковородке из золота отлично получается жареная картошечка. Конечно, в книге есть и тяжёлые моменты, например в 26-й главе. Даже мне было трудно её читать, поскольку сознание находится рядом с умирающим мальчиком Мироном. А финал книги — это просто шок. Я несколько дней ходил с „выключенным“ сознанием, у меня не было ни мыслей, ни слов, ни эмоций. Отзыв решил написать спустя месяц после прочтения. Книга не отпускает. Очень рекомендую к прочтению „Неравновесную устойчивость“ и „21 день до апокалипсиса“ не только любителям фантастики».</p>
         <button class="rmore">Читать полностью ↓</button>
         <div class="rfoot"><b>читатель ЛитРес</b><span>7 июля 2026 · ЛитРес</span></div>
       </article>
 
-      <article class="rcard" data-book="neravnovesnaya" data-order="10" data-len="620" data-likes="0">
-        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«„Неравновесная устойчивость“ — очень интересная и необычная научно-фантастическая книга. Автор удачно сочетает сложные научные идеи с трогательной историей о дружбе, семье и самопожертвовании. Сюжет захватывает с первых страниц: загадочный фотоаппарат, параллельные миры и непростой выбор героев заставляют постоянно задумываться о последствиях своих решений. Особенно понравилось, что за фантастическими событиями скрываются глубокие размышления о реальности, ответственности и любви к близким. Книга оставляет сильное впечатление и ещё долго не выходит из головы. Рекомендую всем любителям умной фантастики».</p>
-        <div class="rfoot"><b>astery</b><span>15 июня 2026 · ЛитРес</span></div>
-      </article>
-
-      <article class="rcard" data-book="neravnovesnaya" data-order="23" data-len="230" data-likes="0">
-        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«Чтобы скрасить серые будни, по рекомендации друзей ознакомилась с книгой. Понравился приятный слог автора, и постепенно погрузилась в происходящее. Часто останавливалась по мере чтения и задумывалась. Вышло чётко».</p>
-        <div class="rfoot"><b>читатель ЛитРес</b><span>26 июня 2026 · ЛитРес</span></div>
-      </article>
-
-      <article class="rcard" data-book="neravnovesnaya" data-order="5" data-len="160" data-likes="0">
-        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«„Неравновесная устойчивость“ — это фантастика, которая заставляет думать. Идея с фотоаппаратом цепляет сразу, а дальше сюжет только набирает обороты».</p>
-        <div class="rfoot"><b>читатель ЛитРес</b><span>2026 · ЛитРес</span></div>
-      </article>
-
-      <article class="rcard" data-book="21-den" data-order="21" data-len="250" data-likes="0">
-        <div class="top"><span class="rbook">21 день до апокалипсиса</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«Интересные фантастические рассказы от нового автора. Павлов пишет очень образно, интересно. Читается очень легко. Захватывает с главы третьей. Все три рассказа понравились. Видел, что вышли ещё книги у этого автора, обязательно прочту».</p>
-        <div class="rfoot"><b>читатель ЛитРес</b><span>22 июня 2026 · ЛитРес</span></div>
-      </article>
-
-      <article class="rcard" data-book="21-den" data-order="20" data-len="200" data-likes="0">
-        <div class="top"><span class="rbook">21 день до апокалипсиса</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«Слышала о ней на тематическом форуме и решила ознакомиться. Понравился приятный слог автора, и оперативно погрузилась в происходящее. Живые герои доставили кучу эмоций, получила кайф».</p>
-        <div class="rfoot"><b>читатель ЛитРес</b><span>20 июня 2026 · ЛитРес</span></div>
-      </article>
-
-      <article class="rcard" data-book="21-den" data-order="19" data-len="330" data-likes="0">
+      <article class="rcard" data-book="21-den" data-mix="17" data-order="19" data-len="330" data-likes="0">
         <div class="top"><span class="rbook">21 день до апокалипсиса</span><span class="rstars">★★★★★</span></div>
         <p class="rtext">«Не особенно люблю апокалиптические сюжеты, но название меня заинтересовало. Могу сказать, что автору удалось втянуть меня в чтение. Интересно. Не просто увлекательно, но и по-настоящему проникаешься. Любопытное переплетение историй. И важно, что в героях есть вера и стремление жить, что упадничество не берёт верх».</p>
         <div class="rfoot"><b>читатель ЛитРес</b><span>20 июня 2026 · ЛитРес</span></div>
       </article>
 
-      <article class="rcard" data-book="21-den" data-order="17" data-len="210" data-likes="0">
-        <div class="top"><span class="rbook">21 день до апокалипсиса</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«У автора классный слог, книга так легко читается, очень интересно, не пресно, главные герои и в целом сам сюжет мне понравились. Точно планирую новые книги автора тоже брать во внимание)»</p>
-        <div class="rfoot"><b>читатель ЛитРес</b><span>19 июня 2026 · ЛитРес</span></div>
+      <article class="rcard" data-book="neravnovesnaya" data-mix="18" data-order="36" data-len="170" data-likes="1">
+        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Очень стоящая книга. Для настоящих ценителей жанра, которые понимают, что фантастика — это не ракеты и космос, а все, что ныне недоступно человеку».</p>
+        <div class="rfoot"><b>Сашка Маркелов</b><span>23 декабря 2026 · ЛитРес · <span class="likes">1 лайк</span></span></div>
       </article>
 
-      <article class="rcard" data-book="21-den" data-order="16" data-len="260" data-likes="0">
-        <div class="top"><span class="rbook">21 день до апокалипсиса</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«Очень интересные фантастические рассказы от нового автора. Раньше Павлова нигде на ЛитРес не встречал. Пишет красочно и легко, читать интересно. Гею он классную придумал. Братиславу очень сопереживаешь. Мне понравилось, ценить жизнь начинаешь».</p>
-        <div class="rfoot"><b>читатель ЛитРес</b><span>19 июня 2026 · ЛитРес</span></div>
-      </article>
-
-      <article class="rcard top" data-book="vovkiny" data-order="12" data-len="430" data-likes="62">
-        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="topbadge">Топ-отзыв · 62</span></div>
-        <p class="rtext">«Удивительно тёплые рассказы про детство без гаджетов, но с настоящими приключениями. Отдельное удовольствие — иллюстрации. Они словно оживляют воспоминания о лете у бабушки. После каждой истории хочется обнять своих детей и рассказать им что-то из собственного детства. Очень рекомендую для детей и их родителей, которые ещё помнят вкус земляники с молоком и запах поездов дальнего следования».</p>
-        <div class="rfoot"><b>Белка</b><span>16 июня 2026 · ЛитРес · <span class="likes">62 лайка</span></span></div>
-      </article>
-
-      <article class="rcard" data-book="vovkiny" data-order="18" data-len="240" data-likes="27">
-        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«Я уж начал было подумывать, что хорошие детские писатели остались в советском прошлом. Эта книга заставила пересмотреть данный взгляд. Красивое оформление, качественные, интересные подрастающим детям рассказы. Полезная книга».</p>
-        <div class="rfoot"><b>sn043328</b><span>19 июня 2026 · ЛитРес · <span class="likes">27 лайков</span></span></div>
-      </article>
-
-      <article class="rcard" data-book="vovkiny" data-order="15" data-len="260" data-likes="20">
-        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«Я являюсь детским литературным критиком и давно не встречала такой качественной детской литературы, даже и придраться особо не к чему. Сюжеты все интересные, с юмором. Вовка — это психологически точный портрет ребёнка, все диалоги живые».</p>
-        <div class="rfoot"><b>Лариса Д</b><span>18 июня 2026 · ЛитРес · <span class="likes">20 лайков</span></span></div>
-      </article>
-
-      <article class="rcard" data-book="vovkiny" data-order="22" data-len="250" data-likes="19">
-        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«Интересная детская книга. Автор удивительно тонко уловил детскую психологию, описав знакомые каждому ситуации с любовью и юмором. Истории Вовки это не нравоучения, а тёплые беседы по душам. Рекомендую всем родителям для уютного чтения».</p>
-        <div class="rfoot"><b>Светлана Орлова</b><span>22 июня 2026 · ЛитРес · <span class="likes">19 лайков</span></span></div>
-      </article>
-
-      <article class="rcard" data-book="vovkiny" data-order="25" data-len="270" data-likes="18">
-        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«Интересные, душевные детские рассказы, написанные хорошим правильным русским языком. Читать очень легко, детям нравится. Рассказ про часы просто находка. То как дядя Валера учит пользоваться механическими часами — это очень грамотный педагогический приём».</p>
-        <div class="rfoot"><b>Евгений Рябинин</b><span>3 июля 2026 · ЛитРес · <span class="likes">18 лайков</span></span></div>
-      </article>
-
-      <article class="rcard" data-book="vovkiny" data-order="13" data-len="290" data-likes="5">
-        <div class="top"><span class="rbook">Вовкины рассказы</span><span class="rstars">★★★★★</span></div>
-        <p class="rtext">«Наконец-то появился добротный детский писатель. Автор который интересно и просто, доступно пишет и который знает детскую психологию. Очень достоверно прописаны дети, и их диалоги, особенно Вовка, его взросление. Обязательно к прочтению в детских учреждениях и каждому родителю».</p>
-        <div class="rfoot"><b>Ксения Иванова</b><span>17 июня 2026 · ЛитРес · <span class="likes">5 лайков</span></span></div>
-      </article>
-
-      <article class="rcard" data-book="vovkiny" data-order="14" data-len="300" data-likes="5">
+      <article class="rcard" data-book="vovkiny" data-mix="19" data-order="14" data-len="300" data-likes="5">
         <div class="top"><span class="rbook">Вовкины рассказы</span><span class="rstars">★★★★★</span></div>
         <p class="rtext">«Совершенно потрясающая книга! Эти рассказы словно возвращают в детство, когда не было гаджетов, а жизнь была настоящим приключением. Иллюстрации очень милые и создают атмосферу. Каждый рассказ напоминает о летнем времени у бабушки, хочется делиться с детьми своими историческими моментами!»</p>
         <div class="rfoot"><b>Иванна Хлопина</b><span>17 июня 2026 · ЛитРес · <span class="likes">5 лайков</span></span></div>
       </article>
 
-      <article class="rcard" data-book="vovkiny" data-order="24" data-len="350" data-likes="3">
+      <article class="rcard" data-book="neravnovesnaya" data-mix="20" data-order="10" data-len="620" data-likes="0">
+        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«„Неравновесная устойчивость“ — очень интересная и необычная научно-фантастическая книга. Автор удачно сочетает сложные научные идеи с трогательной историей о дружбе, семье и самопожертвовании. Сюжет захватывает с первых страниц: загадочный фотоаппарат, параллельные миры и непростой выбор героев заставляют постоянно задумываться о последствиях своих решений. Особенно понравилось, что за фантастическими событиями скрываются глубокие размышления о реальности, ответственности и любви к близким. Книга оставляет сильное впечатление и ещё долго не выходит из головы. Рекомендую всем любителям умной фантастики».</p>
+        <div class="rfoot"><b>astery</b><span>15 июня 2026 · ЛитРес</span></div>
+      </article>
+
+      <article class="rcard" data-book="21-den" data-mix="21" data-order="16" data-len="260" data-likes="0">
+        <div class="top"><span class="rbook">21 день до апокалипсиса</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Очень интересные фантастические рассказы от нового автора. Раньше Павлова нигде на ЛитРес не встречал. Пишет красочно и легко, читать интересно. Гею он классную придумал. Братиславу очень сопереживаешь. Мне понравилось, ценить жизнь начинаешь».</p>
+        <div class="rfoot"><b>читатель ЛитРес</b><span>19 июня 2026 · ЛитРес</span></div>
+      </article>
+
+      <article class="rcard" data-book="neravnovesnaya" data-mix="22" data-order="35" data-len="180" data-likes="1">
+        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Ничего сверхсложного, или сверхнового в книге нет, но ее ХОЧЕТСЯ дочитать до конца. Живой текст, хороший слог и герои, которые двигают сюжет, а не живут в нем».</p>
+        <div class="rfoot"><b>Валерий Степанов</b><span>23 декабря 2026 · ЛитРес · <span class="likes">1 лайк</span></span></div>
+      </article>
+
+      <article class="rcard" data-book="vovkiny" data-mix="23" data-order="24" data-len="350" data-likes="3">
         <div class="top"><span class="rbook">Вовкины рассказы</span><span class="rstars">★★★★★</span></div>
         <p class="rtext">«Отличная книга, которая затягивает с первых страниц. Автор по-настоящему понимает детскую психологию. Истории про Вовку живые, честные и без лишнего занудства. Это добрые и поучительные рассказы о самом важном. Искренне рекомендую всем родителям и учителям для совместного чтения с детьми — отличный повод поговорить по душам и просто посмеяться».</p>
         <div class="rfoot"><b>Виктория</b><span>27 июня 2026 · ЛитРес · <span class="likes">3 лайка</span></span></div>
+      </article>
+
+      <article class="rcard" data-book="neravnovesnaya" data-mix="24" data-order="23" data-len="230" data-likes="0">
+        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Чтобы скрасить серые будни, по рекомендации друзей ознакомилась с книгой. Понравился приятный слог автора, и постепенно погрузилась в происходящее. Часто останавливалась по мере чтения и задумывалась. Вышло чётко».</p>
+        <div class="rfoot"><b>читатель ЛитРес</b><span>26 июня 2026 · ЛитРес</span></div>
+      </article>
+
+      <article class="rcard" data-book="neravnovesnaya" data-mix="25" data-order="32" data-len="200" data-likes="1">
+        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Читать? Читайте! Я уверен, понравится тот размах, с которым Владимир подошёл к своим героям и мирам. Это же целая вселенная. Писать можно и другим — фанфики и прочее. Возможностей море».</p>
+        <div class="rfoot"><b>Вадим Королев</b><span>23 декабря 2026 · ЛитРес · <span class="likes">1 лайк</span></span></div>
+      </article>
+
+      <article class="rcard" data-book="neravnovesnaya" data-mix="26" data-order="30" data-len="200" data-likes="1">
+        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Квантовая запутанность — это наша жизнь. Наша суровая действительность, которая делает каждый выбор лишь узлом в большой цепочке и при этом ценой, платить которую придётся всю жизнь».</p>
+        <div class="rfoot"><b>ProstoZed</b><span>23 декабря 2026 · ЛитРес · <span class="likes">1 лайк</span></span></div>
+      </article>
+
+      <article class="rcard" data-book="neravnovesnaya" data-mix="27" data-order="29" data-len="210" data-likes="1">
+        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Прочитал. Сел, подумал. Лично меня разобрали сомнения в том, а фантастика ли все это? Или книга сложнее, чем выглядит? Если так — автор очень большой молодец, что сделал нечто подобное!»</p>
+        <div class="rfoot"><b>Бэдный щит</b><span>23 декабря 2026 · ЛитРес · <span class="likes">1 лайк</span></span></div>
+      </article>
+
+      <article class="rcard" data-book="neravnovesnaya" data-mix="28" data-order="28" data-len="150" data-likes="1">
+        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«…Очень понравилась арка главного героя с его мучительными выборами. Героизм через мучения — только так и никак иначе быть не может».</p>
+        <div class="rfoot"><b>Девяткин</b><span>23 декабря 2026 · ЛитРес · <span class="likes">1 лайк</span></span></div>
+      </article>
+
+      <article class="rcard" data-book="neravnovesnaya" data-mix="29" data-order="39" data-len="140" data-likes="1">
+        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Стоит ли читать авторов, которые не пиарятся на каждом углу? Стоит. Они пишут истинные шедевры, потому что пишут от души».</p>
+        <div class="rfoot"><b>Елена Жиркова</b><span>23 декабря 2026 · ЛитРес · <span class="likes">1 лайк</span></span></div>
+      </article>
+
+      <article class="rcard" data-book="neravnovesnaya" data-mix="30" data-order="31" data-len="200" data-likes="1">
+        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«Исключительно! Если бы книга была в бумаге — купил бы. Продумать такое многомирье, которое, как клетки тела человека — живут и умирают, но в каждом есть копия, которая может отличаться лишь чуточку».</p>
+        <div class="rfoot"><b>Аркадий Коекин</b><span>23 декабря 2026 · ЛитРес · <span class="likes">1 лайк</span></span></div>
+      </article>
+
+      <article class="rcard" data-book="neravnovesnaya" data-mix="31" data-order="5" data-len="160" data-likes="0">
+        <div class="top"><span class="rbook">Неравновесная устойчивость</span><span class="rstars">★★★★★</span></div>
+        <p class="rtext">«„Неравновесная устойчивость“ — это фантастика, которая заставляет думать. Идея с фотоаппаратом цепляет сразу, а дальше сюжет только набирает обороты».</p>
+        <div class="rfoot"><b>читатель ЛитРес</b><span>2026 · ЛитРес</span></div>
       </article>
 
     </div>
@@ -1197,7 +1198,7 @@ html:not(.js) .more-wrap{display:none}
       <a href="https://vk.com/pav_love31" target="_blank" rel="noopener noreferrer">ВК</a>
       <a href="https://www.litres.ru/author/vladimir-pavlov-33933053/" target="_blank" rel="noopener noreferrer">ЛитРес</a>
     </div>
-    <p class="stamp">Версия сайта: 23 декабря 2026 · добавлены 12 отзывов о «Неравновесной устойчивости», статистика 615/126</p>
+    <p class="stamp">Версия сайта: 23 декабря 2026 · лента отзывов вразнобой</p>
   </div>
 </footer>
 <button class="to-top" id="toTop" aria-label="Наверх">↑</button>
@@ -1281,7 +1282,7 @@ function observeReveals(){
   all(".reveal:not(.visible)").forEach(function(e){io.observe(e);});
 }
 function showToast(msg){toast.textContent=msg;toast.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(function(){toast.classList.remove("show");},2200);}
-var revFilter="all",revLimit=8,revQuery="",revSort="new";
+var revFilter="all",revLimit=8,revQuery="",revSort="mix";
 function paintReviews(){
   var grid=$("#revGrid");if(!grid)return;
   var cards=all("#revGrid .rcard");
@@ -1291,9 +1292,11 @@ function paintReviews(){
     return okBook&&okQuery;
   });
   matched.sort(function(a,b){
+    var am=+a.getAttribute("data-mix"),bm=+b.getAttribute("data-mix");
     var ao=+a.getAttribute("data-order"),bo=+b.getAttribute("data-order");
     var al=+a.getAttribute("data-len"),bl=+b.getAttribute("data-len");
     var ak=+a.getAttribute("data-likes"),bk=+b.getAttribute("data-likes");
+    if(revSort==="mix")return am-bm;
     if(revSort==="likes")return (bk-ak)||(bo-ao);
     if(revSort==="long")return bl-al;
     if(revSort==="short")return al-bl;
